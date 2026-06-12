@@ -1,0 +1,82 @@
+[
+  {
+    "id": "faq-01",
+    "category": "general",
+    "categoryName": {
+      "hi": "सामान्य प्रश्न",
+      "en": "General"
+    },
+    "question": {
+      "hi": "क्या आपके यहाँ उपलब्ध सभी कंपनियों के खाद और बीज असली हैं?",
+      "en": "Are all fertilizers and seeds at your store genuine?"
+    },
+    "answer": {
+      "hi": "हाँ, बिल्कुल। हम सीधे कंपनियों (जैसे RCF, उत्तम, श्रीराम, बायर, सिंजेंटा) के अधिकृत वितरकों से ही स्टॉक मंगाते हैं। हर बैग और बोतल पर सरकारी होलोग्राम, क्यूआर कोड और बैच नंबर होता है जिसे आप सत्यापित कर सकते हैं।",
+      "en": "Yes, absolutely. We source our stock directly from authorized distributors of reputed companies (like RCF, Uttam, Shriram, Bayer, Syngenta). Every bag/bottle has official holograms, QR codes, and batch numbers for verification."
+    }
+  },
+  {
+    "id": "faq-02",
+    "category": "general",
+    "categoryName": {
+      "hi": "सामान्य प्रश्न",
+      "en": "General"
+    },
+    "question": {
+      "hi": "दुकान खुलने और बंद होने का समय क्या है?",
+      "en": "What are the shop timings?"
+    },
+    "answer": {
+      "hi": "हमारी दुकान प्रतिदिन (सोमवार से रविवार) सुबह 9:00 बजे से शाम 7:00 बजे तक खुली रहती है ताकि किसान भाई अपनी सुविधा अनुसार किसी भी दिन असली खाद और बीज ले सकें।",
+      "en": "Our shop is open daily (Monday to Sunday) from 9:00 AM to 7:00 PM, ensuring farmers can get genuine fertilizers and seeds on any day of the week."
+    }
+  },
+  {
+    "id": "faq-03",
+    "category": "products",
+    "categoryName": {
+      "hi": "उत्पाद और बीज",
+      "en": "Products & Seeds"
+    },
+    "question": {
+      "hi": "क्या आपके पास फसलों और सब्जियों के उन्नत हाइब्रिड बीज उपलब्ध हैं?",
+      "en": "Do you stock high-quality hybrid seeds?"
+    },
+    "answer": {
+      "hi": "हाँ, हमारे पास धान, मक्का और गेहूं (जैसे श्रीराम सुपर 303) के अलावा सब्जियों के उच्च गुणवत्ता वाले प्रमाणित हाइब्रिड बीज (सिंजेंटा व अन्य शीर्ष ब्रांड्स) हमेशा उपलब्ध रहते हैं, जो अधिक पैदावार और बीमारियों के प्रति सहनशीलता देते हैं।",
+      "en": "Yes, we always stock certified hybrid seeds of Paddy (Dhaan), Maize (Makka), and Wheat (like Shriram Super 303), alongside high-quality vegetable seeds from top brands like Syngenta and others."
+    }
+  },
+  {
+    "id": "faq-04",
+    "category": "orders",
+    "categoryName": {
+      "hi": "ऑर्डर और पिक-अप",
+      "en": "Orders & Pickup"
+    },
+    "question": {
+      "hi": "क्या मैं थोक मात्रा में खाद या बीज खरीद सकता हूँ? क्या कोई छूट मिलेगी?",
+      "en": "Can I place a bulk order? Are there any discounts?"
+    },
+    "answer": {
+      "hi": "यह उत्पाद पर निर्भर करता है। हम हर उत्पाद पर छूट नहीं दे सकते क्योंकि हमारा मुख्य लक्ष्य उत्तम गुणवत्ता प्रदान करना है, और उच्च गुणवत्ता के लिए उचित मूल्य आवश्यक है। हमारा स्पष्ट सिद्धांत है - 'दाम से समझौता होगा, काम (गुणवत्ता) से नहीं'।",
+      "en": "It depends on the specific product. We cannot offer discounts on every product because our primary target is providing premium quality, and maintaining top quality requires proper pricing. Our motto is: 'We can compromise on price, but never on quality.'"
+    }
+  },
+  {
+    "id": "faq-05",
+    "category": "services",
+    "categoryName": {
+      "hi": "कृषि सलाह",
+      "en": "Agri Consultation"
+    },
+    "question": {
+      "hi": "क्या आपके यहाँ से सामान खरीदने पर फसल की देखरेख और सलाह मिलती है?",
+      "en": "Do you provide advice and crop support if I buy products from your shop?"
+    },
+    "answer": {
+      "hi": "हाँ, यदि आप हमारे स्टोर से खाद, बीज या कृषि दवाएं खरीदते हैं, तो हम फसल की बुवाई से लेकर कटाई (अंत) तक पूरी सलाह और मार्गदर्शन प्रदान करते हैं। आप किसी भी समय व्हाट्सएप (7007424970) पर अपनी फसल की स्थिति साझा कर परामर्श ले सकते हैं।",
+      "en": "Yes, if you purchase fertilizers, seeds, or crop protection products from our shop, we provide complete advisory and guidance throughout the crop cycle until the harvest. You can share your crop status on WhatsApp (7007424970) anytime for guidance."
+    }
+  }
+]

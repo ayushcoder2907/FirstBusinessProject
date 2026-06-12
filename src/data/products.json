@@ -1,0 +1,1739 @@
+[
+  {
+    "id": "prod-01",
+    "name": {
+      "hi": "नीम कोटेड यूरिया (Urea)",
+      "en": "Neem Coated Urea"
+    },
+    "category": "fertilizer",
+    "categoryName": {
+      "hi": "उर्वरक (Fertilizer)",
+      "en": "Fertilizer"
+    },
+    "description": {
+      "hi": "फसलों के स्वस्थ वानस्पतिक विकास और नाइट्रोजन की कमी दूर करने के लिए सर्वोच्च खाद।",
+      "en": "Essential nitrogen fertilizer for crop vegetative growth and nitrogen deficiency correction."
+    },
+    "details": {
+      "hi": "नीम कोटेड यूरिया नाइट्रोजन का सबसे लोकप्रिय स्रोत है। नीम कोटिंग के कारण नाइट्रोजन धीरे-धीरे और लंबे समय तक फसल को मिलता रहता है। यह पत्तियों में गहरा हरापन लाता है।",
+      "en": "Neem coated urea is the most popular source of nitrogen. Neem coating ensures slow release of nitrogen, increasing plant height and leaf greenness."
+    },
+    "usage": {
+      "hi": "फसल और सिंचाई के अनुसार 40-50 किलोग्राम प्रति एकड़ (टॉप ड्रेसिंग)।",
+      "en": "40-50 Kg per acre as top dressing depending on crop stage and irrigation."
+    },
+    "image": "https://www.spic.in/wp-content/uploads/2021/10/01.-BHARAT-UREA.png",
+    "price": "नियंत्रित सरकारी दर पर उपलब्ध / Govt. Prescribed Rates",
+    "packing": "45 Kg Bag",
+    "brand": "RCF / Reputed Brands",
+    "inStock": true,
+    "featured": true,
+    "tags": [
+      "Nitrogen",
+      "Growth",
+      "Urea"
+    ],
+    "functioning": {
+      "hi": "यह फसल में नाइट्रोजन की मुख्य कमी को दूर करता है। नीम कोटिंग नाइट्रोजन को धीरे-धीरे जारी करने में मदद करती है, जिससे हवा में उड़ने या पानी के साथ बहने का नुकसान कम होता है और फसल लंबे समय तक हरी-भरी रहती है।",
+      "en": "Supplies essential nitrogen. Neem coating slows down nitrification, reducing volatilization and leaching losses, ensuring a steady and prolonged nitrogen supply to crops."
+    }
+  },
+  {
+    "id": "prod-02",
+    "name": {
+      "hi": "डीएपी खाद (DAP 18:46:0)",
+      "en": "DAP Fertilizer (18:46:0)"
+    },
+    "category": "fertilizer",
+    "categoryName": {
+      "hi": "उर्वरक (Fertilizer)",
+      "en": "Fertilizer"
+    },
+    "description": {
+      "hi": "जड़ों की मजबूती और शुरुआती फुटाव के लिए उत्तम फॉस्फोरस युक्त खाद।",
+      "en": "Phosphorus-rich fertilizer vital for root growth, tillering, and initial crop development."
+    },
+    "details": {
+      "hi": "डीएपी में 18% नाइट्रोजन और 46% फॉस्फोरस होता है। यह बीज अंकुरण के बाद पौधों की जड़ों को मजबूत बनाता है और कल्लों का अधिक फुटाव सुनिश्चित करता है।",
+      "en": "Contains 18% Nitrogen and 46% Phosphorus. Promotes root system development and increases tillering in early crop stages."
+    },
+    "usage": {
+      "hi": "बुवाई के समय खेत की तैयारी में 50 किलोग्राम प्रति एकड़ (फसल अनुसार)।",
+      "en": "50 Kg per acre at the time of sowing/planting."
+    },
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrDV3yfWZJ5IePAgUdYBL7MlmzHOCIZGlO3A&s",
+    "price": "नियंत्रित सरकारी दर पर उपलब्ध / Govt. Prescribed Rates",
+    "packing": "50 Kg Bag",
+    "brand": "Uttam / Reputed Brands",
+    "inStock": true,
+    "featured": true,
+    "tags": [
+      "Phosphorus",
+      "Roots",
+      "DAP"
+    ],
+    "functioning": {
+      "hi": "फॉस्फोरस (46%) और नाइट्रोजन (18%) प्रदान करता है। यह जड़ों के तेजी से विकास, शुरुआती सेल विभाजन और फसल में अधिक फुटाव/फूल बनने में मदद करता है।",
+      "en": "Provides highly soluble Phosphorus (46%) and starter Nitrogen (18%). Crucial for root development, cell division, and early plant vigor."
+    }
+  },
+  {
+    "id": "prod-03",
+    "name": {
+      "hi": "एनपीके 12:32:16 (NPK 12:32:16)",
+      "en": "NPK 12:32:16 Fertilizer"
+    },
+    "category": "fertilizer",
+    "categoryName": {
+      "hi": "उर्वरक (Fertilizer)",
+      "en": "Fertilizer"
+    },
+    "description": {
+      "hi": "नाइट्रोजन, फॉस्फोरस और पोटाश का सर्वोत्तम मिश्रण, फसल की संतुलित वृद्धि के लिए उपयोगी।",
+      "en": "Balanced blend of Nitrogen, Phosphorus, and Potassium for multi-stage crop nourishment."
+    },
+    "details": {
+      "hi": "यह खाद पौधों को जड़, तने और फलों की सर्वांगीण वृद्धि के लिए समान रूप से पोषण देती है। विशेष रूप से आलू, गेहूं और दलहनी फसलों के लिए उत्तम है।",
+      "en": "Provides complete nutrients for robust roots, sturdy stems, and grains. Ideal for potatoes, wheat, and pulses."
+    },
+    "usage": {
+      "hi": "बुवाई या रोपाई के समय 50 किलोग्राम प्रति एकड़।",
+      "en": "50 Kg per acre during sowing or transplanting."
+    },
+    "image": "https://www.coromandel.biz/wp-content/uploads/2025/03/c_Packshot_Side_12-32-16.webp",
+    "price": "नियंत्रित सरकारी दर पर उपलब्ध / Govt. Prescribed Rates",
+    "packing": "50 Kg Bag",
+    "brand": "Reputed Brands",
+    "inStock": true,
+    "featured": false,
+    "tags": [
+      "NPK",
+      "Balanced",
+      "Wheat",
+      "Potato"
+    ],
+    "functioning": {
+      "hi": "संतुलित नाइट्रोजन, फास्फोरस और पोटाश प्रदान करता है। यह पत्तियों की वृद्धि, जड़ों की मजबूती और आलू व अनाज में दानों के भराव के लिए उत्तम है।",
+      "en": "Delivers N, P, and K in a 12:32:16 ratio. Promotes robust foliage growth, deep root development, and starch/grain filling in wheat and potato crops."
+    }
+  },
+  {
+    "id": "prod-04",
+    "name": {
+      "hi": "म्यूरिएट ऑफ पोटाश (MOP / Potash)",
+      "en": "Muriate of Potash (MOP)"
+    },
+    "category": "fertilizer",
+    "categoryName": {
+      "hi": "उर्वरक (Fertilizer)",
+      "en": "Fertilizer"
+    },
+    "description": {
+      "hi": "दाने चमकीले व मोटे बनाने और फसलों में रोग प्रतिरोधक क्षमता बढ़ाने के लिए पोटाश।",
+      "en": "Source of potassium to enhance disease resistance, improve grain shine, and boost crop yield."
+    },
+    "details": {
+      "hi": "पोटाश फसलों की गुणवत्ता में सुधार करता है, फलों और सब्जियों में मिठास बढ़ाता है, और सूखे व पाले के प्रति फसल की सुरक्षा करता है।",
+      "en": "Potash improves starch/sugar transport in sugarcane and potatoes. Strengthens plants against lodging and diseases."
+    },
+    "usage": {
+      "hi": "बुवाई के समय या पहली सिंचाई पर 25-30 किलोग्राम प्रति एकड़।",
+      "en": "25-30 Kg per acre during sowing or first top dressing."
+    },
+    "image": "https://5.imimg.com/data5/SELLER/Default/2025/3/498162908/VP/RK/WV/243142326/img-20250325-wa0017.jpg",
+    "price": "नियंत्रित सरकारी दर पर उपलब्ध / Govt. Prescribed Rates",
+    "packing": "50 Kg Bag",
+    "brand": "RCF / Reputed Brands",
+    "inStock": true,
+    "featured": false,
+    "tags": [
+      "Potash",
+      "Potassium",
+      "Grains"
+    ],
+    "functioning": {
+      "hi": "पोटेशियम की आपूर्ति करता है जो पानी के अवशोषण और एंजाइम सक्रियण को नियंत्रित करता है। यह दानों के आकार, चमक, वजन और रोग प्रतिरोधक क्षमता को बढ़ाता है।",
+      "en": "Supplies Potassium (60%), which regulates water uptake, stomatal activity, and disease resistance. Boosts grain weight, starch accumulation, and luster."
+    }
+  },
+  {
+    "id": "prod-05",
+    "name": {
+      "hi": "एनपीके 20:20:0:13 (NPK 20:20:0:13)",
+      "en": "NPK 20:20:0:13 Fertilizer"
+    },
+    "category": "fertilizer",
+    "categoryName": {
+      "hi": "उर्वरक (Fertilizer)",
+      "en": "Fertilizer"
+    },
+    "description": {
+      "hi": "नाइट्रोजन, फॉस्फोरस के साथ 13% सल्फर का अमोनियम फॉस्फेट सल्फेट खाद।",
+      "en": "Ammonium Phosphate Sulphate containing Nitrogen, Phosphorus, and 13% Sulphur."
+    },
+    "details": {
+      "hi": "तिलहनी (जैसे सरसों) और दलहनी फसलों के लिए वरदान। यह फसल को सल्फर भी प्रदान करता है जिससे तेल की मात्रा और दानों की चमक बढ़ती है।",
+      "en": "Excellent for oilseeds like mustard and pulses. Provides active Sulphur, enhancing oil content and protein synthesis."
+    },
+    "usage": {
+      "hi": "बुवाई के समय 50 किलोग्राम प्रति एकड़।",
+      "en": "50 Kg per acre at field preparation or sowing."
+    },
+    "image": "https://www.coromandel.biz/wp-content/uploads/2025/03/c_Packshot_Side_20-20-0-13_Side%20Number.webp",
+    "price": "नियंत्रित सरकारी दर पर उपलब्ध / Govt. Prescribed Rates",
+    "packing": "50 Kg Bag",
+    "brand": "Reputed Brands",
+    "inStock": true,
+    "featured": false,
+    "tags": [
+      "Sulphur",
+      "Mustard",
+      "NPK"
+    ],
+    "functioning": {
+      "hi": "अमोनियम फॉस्फेट सल्फेट खाद, जो नाइट्रोजन और फॉस्फोरस के साथ 13% सक्रिय सल्फर प्रदान करती है। सरसों में तेल की मात्रा बढ़ाने के लिए सर्वोत्तम है।",
+      "en": "Delivers nitrogen, phosphorus, and 13% active sulphur. Enhances oil synthesis in oilseeds like mustard and stimulates protein formation in pulses."
+    }
+  },
+  {
+    "id": "prod-06",
+    "name": {
+      "hi": "सिंगल सुपर फॉस्फेट (SSP)",
+      "en": "Single Super Phosphate (SSP)"
+    },
+    "category": "fertilizer",
+    "categoryName": {
+      "hi": "उर्वरक (Fertilizer)",
+      "en": "Fertilizer"
+    },
+    "description": {
+      "hi": "फॉस्फोरस, सल्फर और कैल्शियम का सस्ता और उत्तम विकल्प। मिट्टी सुधारक के रूप में उपयोगी।",
+      "en": "Economical fertilizer delivering Phosphorus, Sulphur, and Calcium to crops."
+    },
+    "details": {
+      "hi": "एसएसपी जड़ों के विकास में सहायक है। यह मिट्टी की संरचना सुधारता है और तिलहनी फसलों (जैसे सरसों) में विशेष लाभ देता है।",
+      "en": " एसएसपी is effective in root growth and acidic soils. It provides Phosphorus (16%) and Sulphur (11%)."
+    },
+    "usage": {
+      "hi": "खेत की तैयारी के समय 50-100 किलोग्राम (1-2 बोरी) प्रति एकड़।",
+      "en": "50-100 Kg (1-2 bags) per acre during field preparation."
+    },
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTAAIXtEUjrhJ792JPfQdYtB1hRdwYBhWXeg&s",
+    "price": "नियंत्रित सरकारी दर पर उपलब्ध / Govt. Prescribed Rates",
+    "packing": "50 Kg Bag",
+    "brand": "Reputed Brands",
+    "inStock": true,
+    "featured": false,
+    "tags": [
+      "Phosphorus",
+      "SSP",
+      "Sulphur",
+      "Calcium"
+    ],
+    "functioning": {
+      "hi": "फॉस्फोरस (16%), सल्फर (11%) और कैल्शियम (19%) प्रदान करता है। यह जड़ों की वृद्धि, मिट्टी की बनावट में सुधार और तिलहनी फसलों में सहायक है।",
+      "en": "Supplies Phosphorus, active Sulphur, and Calcium. Enhances root architecture, corrects sulphur deficiencies, and improves soil structure."
+    }
+  },
+  {
+    "id": "prod-07",
+    "name": {
+      "hi": "पानी में घुलनशील एनपीके 19:19:19",
+      "en": "Water Soluble NPK 19:19:19"
+    },
+    "category": "fertilizer",
+    "categoryName": {
+      "hi": "उर्वरक (Fertilizer)",
+      "en": "Fertilizer"
+    },
+    "description": {
+      "hi": "100% पानी में घुलनशील खाद, छिड़काव और ड्रिप सिंचाई के लिए सर्वोत्तम।",
+      "en": "100% water soluble fertilizer containing equal ratios of N, P, and K for foliar spray."
+    },
+    "details": {
+      "hi": "फसल के वानस्पतिक विकास के दौरान पत्तियों पर छिड़काव करने से यह तुरंत अवशोषित हो जाती है और पोषक तत्वों की कमी को तुरंत पूरा करती है।",
+      "en": "Ideal for quick nutrient absorption during active vegetative growth phase via foliar application."
+    },
+    "usage": {
+      "hi": "1 से 1.5 किलोग्राम प्रति एकड़, 150-200 लीटर पानी में घोलकर छिड़काव करें।",
+      "en": "1-1.5 Kg per acre dissolved in 150-200 liters of water."
+    },
+    "image": "https://images.jdmagicbox.com/quickquotes/images_main/mtc2njqymtgxmg-1766421812-zevau6mw.jpg",
+    "price": "उचित दरों पर उपलब्ध / Contact for Price",
+    "packing": "1 Kg Pack",
+    "brand": "Reputed Brands",
+    "inStock": true,
+    "featured": false,
+    "tags": [
+      "NPK",
+      "Foliar",
+      "Soluble"
+    ],
+    "functioning": {
+      "hi": "पत्तियों द्वारा तुरंत अवशोषित होता है। फसल के सभी अंगों को नाइट्रोजन, फास्फोरस और पोटाश का समान अनुपात देकर पीलापन दूर करता है और वानस्पतिक वृद्धि तेज करता है।",
+      "en": "A 100% water-soluble foliar spray. Quickly penetrates plant tissues to correct nutrient stress and promote uniform vegetative growth."
+    }
+  },
+  {
+    "id": "prod-08",
+    "name": {
+      "hi": "पानी में घुलनशील एनपीके 0:52:34",
+      "en": "Water Soluble NPK 0:52:34"
+    },
+    "category": "fertilizer",
+    "categoryName": {
+      "hi": "उर्वरक (Fertilizer)",
+      "en": "Fertilizer"
+    },
+    "description": {
+      "hi": "फूल आने और फल-दाना बनते समय फॉस्फोरस और पोटाश की कमी दूर करने के लिए पानी में घुलनशील खाद।",
+      "en": "Nitrogen-free water soluble fertilizer rich in Phosphorus and Potassium for flowering stages."
+    },
+    "details": {
+      "hi": "यह फल, फूल और दानों के विकास की अवस्था में पौधों को मजबूती प्रदान करता है, जिससे पैदावार और गुणवत्ता में असाधारण सुधार होता है।",
+      "en": "Enriches plants with Phosphate and Potash during pre-flowering and fruit setting stages, enhancing grain weight."
+    },
+    "usage": {
+      "hi": "1 किलोग्राम प्रति 150 लीटर पानी में घोलकर प्रति एकड़ छिड़काव करें।",
+      "en": "1 Kg per acre mixed in 150 liters of water."
+    },
+    "image": "https://agroorbit.s3.ap-south-1.amazonaws.com/uploads/all/Company+Product+Photo/Mahadhan/0.52.34.jpg",
+    "price": "उचित दरों पर उपलब्ध / Contact for Price",
+    "packing": "1 Kg Pack",
+    "brand": "Reputed Brands",
+    "inStock": true,
+    "featured": false,
+    "tags": [
+      "Flowering",
+      "Soluble",
+      "Potash",
+      "Phosphate"
+    ],
+    "functioning": {
+      "hi": "फूल आने और दाना बनते समय फॉस्फोरस और पोटाश की कमी दूर करता है। यह अतिरिक्त वानस्पतिक विकास को रोककर फलों और दानों को मजबूत बनाता है।",
+      "en": "Water-soluble fertilizer applied at pre-flowering/fruiting. Boosts flowering, prevents lodging, and improves grain density and size."
+    }
+  },
+  {
+    "id": "prod-09",
+    "name": {
+      "hi": "सल्फर ऑफ पोटाश (NPK 0:0:50)",
+      "en": "Sulphate of Potash (NPK 0:0:50)"
+    },
+    "category": "fertilizer",
+    "categoryName": {
+      "hi": "उर्वरक (Fertilizer)",
+      "en": "Fertilizer"
+    },
+    "description": {
+      "hi": "क्लोराइड मुक्त पोटाश और सल्फर का मिश्रण, दानों के भराव और आलू की फसल के लिए सर्वोत्तम।",
+      "en": "Chloride-free Potassium fertilizer enriched with Sulphur, best for potato starch and weight."
+    },
+    "details": {
+      "hi": "0:0:50 में 50% पोटेशियम और 17.5% सल्फर होता है। यह आलू, तम्बाकू और फलों की फसलों में गुणवत्ता और शेल्फ लाइफ बढ़ाने के लिए सबसे उपयुक्त है।",
+      "en": "Contains 50% Potash and 17.5% Sulphur. Recommended for potato tubering, vegetables, and fruit quality."
+    },
+    "usage": {
+      "hi": "1-1.5 किलोग्राम प्रति एकड़ छिड़काव करें, या बुवाई के समय डालें।",
+      "en": "1-1.5 Kg per acre dissolved for foliar spray during fruit/tuber growth."
+    },
+    "image": "https://agroorbit.s3.ap-south-1.amazonaws.com/uploads/all/Company+Product+Photo/Mahadhan/0.0.50.png",
+    "price": "उचित दरों पर उपलब्ध / Contact for Price",
+    "packing": "1 Kg Pack",
+    "brand": "Reputed Brands",
+    "inStock": true,
+    "featured": false,
+    "tags": [
+      "Potassium",
+      "Sulphur",
+      "Potato",
+      "Soluble"
+    ],
+    "functioning": {
+      "hi": "क्लोराइड-मुक्त पोटाश और सल्फर स्रोत। आलू, लहसुन और फलों के लिए सर्वोत्तम है क्योंकि क्लोराइड की कमी से कंदों की गुणवत्ता, स्वाद और शेल्फ-लाइफ बढ़ती है।",
+      "en": "Chloride-free potassium fertilizer enriched with sulphur. Best suited for chlorine-sensitive crops like potato and garlic to improve yield quality."
+    }
+  },
+  {
+    "id": "prod-10",
+    "name": {
+      "hi": "जिंक सल्फेट (Zinc Sulphate)",
+      "en": "Zinc Sulphate"
+    },
+    "category": "micronutrient_fertilizer",
+    "categoryName": {
+      "hi": "सूक्ष्म पोषक (Micronutrient)",
+      "en": "Micronutrient"
+    },
+    "description": {
+      "hi": "खैरा रोग की रोकथाम और पौधों में क्लोरोफिल निर्माण के लिए जिंक सल्फेट (33% / 21%)।",
+      "en": "Zinc Sulphate (33% Monohydrate / 21% Heptahydrate) to cure Khaira disease and boost chlorophyll."
+    },
+    "details": {
+      "hi": "धान में खैरा रोग और फसलों में पत्तियां पीली होने की समस्या को दूर करता है। यह एंजाइमों को सक्रिय कर पौधों की पैदावार बढ़ाता है।",
+      "en": "Essential for rice/paddy fields to prevent Zinc deficiency (Khaira disease). Aids in photosynthesis and growth hormone regulation."
+    },
+    "usage": {
+      "hi": "5-10 किलोग्राम प्रति एकड़ खेत की तैयारी के समय (यूरिया के साथ न मिलाकर डालें)।",
+      "en": "5-10 Kg per acre at the time of field preparation."
+    },
+    "image": "https://5.imimg.com/data5/SELLER/Default/2025/7/525320590/KV/PY/JV/53865161/rodenticides-500x500.jpeg",
+    "price": "उचित दरों पर उपलब्ध / Contact for Price",
+    "packing": "5 Kg / 10 Kg Bag",
+    "brand": "Reputed Brands",
+    "inStock": true,
+    "featured": true,
+    "tags": [
+      "Zinc",
+      "Micronutrients",
+      "Paddy",
+      "Wheat"
+    ],
+    "functioning": {
+      "hi": "एंजाइमों को सक्रिय कर क्लोरोफिल निर्माण बढ़ाता है। धान का खैरा रोग और मक्के में सफेद कली (White Bud) रोग की रोकथाम के लिए सर्वोत्तम है।",
+      "en": "Provides zinc and sulphur. Regulates auxin (growth hormone) synthesis and carbohydrate metabolism, preventing Khaira disease in paddy."
+    }
+  },
+  {
+    "id": "prod-11",
+    "name": {
+      "hi": "बेंटोनाइट सल्फर 90% (Sulphur 90%)",
+      "en": "Bentonite Sulphur 90%"
+    },
+    "category": "micronutrient_fertilizer",
+    "categoryName": {
+      "hi": "सूक्ष्म पोषक (Micronutrient)",
+      "en": "Micronutrient"
+    },
+    "description": {
+      "hi": "तिलहनी फसलों में तेल की मात्रा और दानों की चमक बढ़ाने के लिए उच्च कोटि का सल्फर (90%)।",
+      "en": "High grade Bentonite Sulphur 90% granules to boost oil content in oilseeds."
+    },
+    "details": {
+      "hi": "सल्फर पौधों के लिए चौथा सबसे आवश्यक पोषक तत्व है। यह सरसों, आलू और धान की फसल में रोग प्रतिरोधकता तथा पैदावार बढ़ाता है।",
+      "en": "Active Sulphur increases protein synthesis, helps in chlorophyll formation, and improves cold resistance."
+    },
+    "usage": {
+      "hi": "10 किलोग्राम प्रति एकड़ बुवाई या खेत तैयार करते समय डालें।",
+      "en": "10 Kg per acre applied to soil during final ploughing."
+    },
+    "image": "https://m.media-amazon.com/images/I/816BszOxUML.jpg",
+    "price": "उचित दरों पर उपलब्ध / Contact for Price",
+    "packing": "10 Kg Bag",
+    "brand": "Bentogrow / Reputed Brands",
+    "inStock": true,
+    "featured": false,
+    "tags": [
+      "Sulphur",
+      "Mustard",
+      "Potato",
+      "Oilseeds"
+    ],
+    "functioning": {
+      "hi": "मिट्टी में धीरे-धीरे घुलने वाला सल्फर। यह तेल का प्रतिशत बढ़ाता है, प्रोटीन संश्लेषण में सहायता करता है और मिट्टी के पीएच स्तर को संतुलित रखता है।",
+      "en": "Granular elemental sulphur bound with bentonite. Soil microbes convert it into absorbable sulphate over time, lowering pH and improving oil content."
+    }
+  },
+  {
+    "id": "prod-12",
+    "name": {
+      "hi": "मल्टी-माइक्रोन्यूट्रिएंट मिक्सचर (Micronutrient Mixture)",
+      "en": "Soil Micronutrient Mixture"
+    },
+    "category": "micronutrient_fertilizer",
+    "categoryName": {
+      "hi": "सूक्ष्म पोषक (Micronutrient)",
+      "en": "Micronutrient"
+    },
+    "description": {
+      "hi": "लोहा, जिंक, तांबा, मैंगनीज और बोरॉन का संतुलित मिश्रण, मिट्टी के स्वास्थ्य के लिए उपयोगी।",
+      "en": "Balanced mixture of essential trace elements including Zinc, Iron, Boron, Copper, and Manganese."
+    },
+    "details": {
+      "hi": "यह मिट्टी में सूक्ष्म तत्वों की कमी को दूर करता है। पत्तियों का मुड़ना, फूलों का गिरना और पीलापन जैसी समस्याओं में अत्यधिक असरदार है।",
+      "en": "Supplies trace elements directly to soil, preventing leaf curl, flower drops, and poor crop health."
+    },
+    "usage": {
+      "hi": "5-10 किलोग्राम प्रति एकड़ मिट्टी में मिलाकर उपयोग करें।",
+      "en": "5-10 Kg per acre mixed with soil or organic manure."
+    },
+    "image": "https://m.media-amazon.com/images/I/41NzBIVTTrL.jpg",
+    "price": "उचित दरों पर उपलब्ध / Contact for Price",
+    "packing": "5 Kg Bag",
+    "brand": "Reputed Brands",
+    "inStock": true,
+    "featured": false,
+    "tags": [
+      "Boron",
+      "Zinc",
+      "Soil Health",
+      "Trace Elements"
+    ],
+    "functioning": {
+      "hi": "मिट्टी में लोहा, जिंक, तांबा, मैंगनीज और बोरॉन जैसे सूक्ष्म तत्वों की कमी को पूरा कर पत्तियों के मुड़ने और फूलों के गिरने की समस्या को रोकता है।",
+      "en": "Provides a balanced mix of trace minerals (Zn, Fe, B, Mn, Cu). Restores soil health and prevents physiological disorders like leaf curl."
+    }
+  },
+  {
+    "id": "prod-13",
+    "name": {
+      "hi": "बायर स्पीड राउंडअप 54% (Bayer Speed Round Up)",
+      "en": "Bayer Speed Round Up 54%"
+    },
+    "category": "herbicide",
+    "categoryName": {
+      "hi": "खरपतवार नाशक (Herbicide)",
+      "en": "Herbicide"
+    },
+    "description": {
+      "hi": "जिद्दी खरपतवारों को जड़ से समाप्त करने के लिए बायर का शक्तिशाली सिस्टेमिक शाकनाशी।",
+      "en": "Powerful systemic herbicide from Bayer to eliminate tough perennial weeds from roots."
+    },
+    "details": {
+      "hi": "ग्लाइफोसेट युक्त यह शाकनाशी गैर-फसली क्षेत्रों या बुवाई से पूर्व खेतों की जिद्दी घास और खरपतवार को जड़ सहित सुखा देता है।",
+      "en": "Systemic action glyphosate targets tough weeds in non-cropped areas or pre-sowing clearing. High concentration for faster kill."
+    },
+    "usage": {
+      "hi": "1 लीटर प्रति एकड़ 150 लीटर पानी में मिलाकर केवल खाली खेतों/मेढ़ों पर शाकनाशी स्प्रे करें।",
+      "en": "1 Liter per acre dissolved in 150 liters of water sprayed carefully on target weeds."
+    },
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv46vkvM4FFM3UdDLmYoMrm0gcrtpRWNL4KA&s",
+    "price": "उचित दरों पर उपलब्ध / Contact for Price",
+    "packing": "1 Litre Bottle",
+    "brand": "Bayer",
+    "inStock": true,
+    "featured": true,
+    "tags": [
+      "Glyphosate",
+      "Systemic",
+      "Bayer",
+      "Weeds"
+    ],
+    "functioning": {
+      "hi": "प्रणालीगत ग्लाइफोसेट, जो खरपतवार के पत्तों से सोख लिया जाता है और जड़ों तक जाकर जिद्दी खरपतवारों को 5-7 दिनों में पूरी तरह से सुखा देता है।",
+      "en": "Systemic non-selective herbicide. Absorbed by foliage and translocated to root tips, blocking amino acid synthesis to kill weeds completely."
+    }
+  },
+  {
+    "id": "prod-14",
+    "name": {
+      "hi": "हाईजैक सुपर 54% (Hijack Super 54%)",
+      "en": "Hijack Super 54% Herbicide"
+    },
+    "category": "herbicide",
+    "categoryName": {
+      "hi": "खरपतवार नाशक (Herbicide)",
+      "en": "Herbicide"
+    },
+    "description": {
+      "hi": "मेढ़ों और खाली खेतों के खरपतवार को जड़ से नष्ट करने वाली असरदार शाकनाशी दवा।",
+      "en": "Effective herbicide for complete eradication of wild grasses and weed infestation in open fields."
+    },
+    "details": {
+      "hi": "यह दवा शाकनाशी क्रिया द्वारा खरपतवार के पत्तों से होकर जड़ तक फैलती है और 7-10 दिनों में जिद्दी से जिद्दी घास को नष्ट कर देती है।",
+      "en": "Hijack Super translocates from leaves to the root system, drying up stubborn weeds within a week."
+    },
+    "usage": {
+      "hi": "80-100 मिलीलीटर प्रति 15 लीटर पानी की टंकी में घोलकर स्प्रे करें।",
+      "en": "80-100 ml per 15-liter spray tank sprayed directly onto green weeds."
+    },
+    "image": "https://insecticidesindia.com/wp-content/uploads/2023/05/hijack-super.png",
+    "price": "उचित दरों पर उपलब्ध / Contact for Price",
+    "packing": "500 ml / 1 Litre",
+    "brand": "Reputed Brands",
+    "inStock": true,
+    "featured": false,
+    "tags": [
+      "Weed Control",
+      "Systemic शाकनाशी"
+    ],
+    "functioning": {
+      "hi": "प्रणालीगत शाकनाशी जो खरपतवारों के पत्तों द्वारा सोखकर उनकी जड़ों तक पहुंचता है और चौड़ी व संकरी पत्ती वाली जंगली घास को धीरे-धीरे सड़ा देता है।",
+      "en": "Systemic herbicide that disrupts weed protein synthesis, leading to yellowing, root decay, and total weed control in open areas."
+    }
+  },
+  {
+    "id": "prod-15",
+    "name": {
+      "hi": "मीरा 71 शाकनाशी (Meera 71)",
+      "en": "Meera 71 Herbicide"
+    },
+    "category": "herbicide",
+    "categoryName": {
+      "hi": "खरपतवार नाशक (Herbicide)",
+      "en": "Herbicide"
+    },
+    "description": {
+      "hi": "अमोनियम साल्ट 71% एसजी युक्त दानेदार शक्तिशाली गैर-चयनात्मक शाकनाशी।",
+      "en": "Granular Ammonium Salt of Glyphosate 71% SG for systemic control of deep-rooted weeds."
+    },
+    "details": {
+      "hi": "यह एक दानेदार शाकनाशी है जो खेतों की मेढ़ों और खाली पड़े खेतों में उगने वाले सभी प्रकार के घास-फूस को जड़ से नष्ट करने में अत्यंत कारगर है।",
+      "en": "Dry soluble granules of Glyphosate 71%. Highly effective against broad-leaf and narrow-leaf weeds in non-crop areas."
+    },
+    "usage": {
+      "hi": "100 ग्राम मीरा 71 पैकेट को 15 लीटर पानी में घोलकर खरपतवार पर सीधे छिड़काव करें।",
+      "en": "100g sachet dissolved in 15 liters of water sprayed directly on active weeds."
+    },
+    "image": "https://cdn.shopify.com/s/files/1/0722/2059/files/mera-71-herbicide-file-20111.jpg?v=1747130799",
+    "price": "उचित दरों पर उपलब्ध / Contact for Price",
+    "packing": "100g Sachet",
+    "brand": "Excel / Reputed Brands",
+    "inStock": true,
+    "featured": false,
+    "tags": [
+      "Granular",
+      "Glyphosate",
+      "Meera 71"
+    ],
+    "functioning": {
+      "hi": "दानेदार ग्लाइफोसेट 71% SG। यह पानी में घुलकर पत्तियों के रास्ते मोथा, दूब और अन्य गहरी जड़ वाले खरपतवारों को जड़ समेत नष्ट करता है।",
+      "en": "Granular Glyphosate 71% SG. Quickly penetrates weed cuticle and moves to underground rhizomes and tubers, ensuring complete eradication."
+    }
+  },
+  {
+    "id": "prod-16",
+    "name": {
+      "hi": "राउंडअप 41% (Round Up 41% SL)",
+      "en": "Round Up 41% SL"
+    },
+    "category": "herbicide",
+    "categoryName": {
+      "hi": "खरपतवार नाशक (Herbicide)",
+      "en": "Herbicide"
+    },
+    "description": {
+      "hi": "ग्लाइफोसेट 41% एसएल, खरपतवारों के सफाये के लिए सबसे लोकप्रिय लिक्विड शाकनाशी।",
+      "en": "Glyphosate 41% SL, the most widely trusted liquid systemic herbicide for total weed control."
+    },
+    "details": {
+      "hi": "फसलों की बुवाई से पहले खेत की सफाई और मेढ़ों की घास सुखाने के लिए सबसे पुराना और भरोसेमंद नाम। यह घास को पीला कर धीरे-धीरे नष्ट करता है।",
+      "en": "Trusted for pre-sowing land clearance. Reaches root tips of weed plants, preventing regeneration."
+    },
+    "usage": {
+      "hi": "1 लीटर प्रति एकड़ खाली खेत में हरी घास पर स्प्रे करें।",
+      "en": "1 Liter per acre sprayed on lush green weeds in vacant land."
+    },
+    "image": "https://cdn.shopify.com/s/files/1/0722/2059/files/roundup-herbicide-file-2204.jpg?v=1737425968",
+    "price": "उचित दरों पर उपलब्ध / Contact for Price",
+    "packing": "1 Litre Bottle",
+    "brand": "Monsanto / Bayer",
+    "inStock": true,
+    "featured": false,
+    "tags": [
+      "Glyphosate 41%",
+      "Roundup",
+      "Liquid"
+    ],
+    "functioning": {
+      "hi": "मानक सिस्टेमिक ग्लाइफोसेट 41% SL। यह खाली खेत और मेढ़ों की घास सुखाने के लिए सबसे पुराना और भरोसेमंद नाम है जो जड़ों तक काम करता है।",
+      "en": "Standard systemic non-selective herbicide. Translocates through weed phloem to completely destroy root zones of annual/perennial grasses."
+    }
+  },
+  {
+    "id": "prod-17",
+    "name": {
+      "hi": "ड्रायफॉस्फेट 41% (Dryphosate 41%)",
+      "en": "Dryphosate 41% SL"
+    },
+    "category": "herbicide",
+    "categoryName": {
+      "hi": "खरपतवार नाशक (Herbicide)",
+      "en": "Herbicide"
+    },
+    "description": {
+      "hi": "सस्ता और असरदार ग्लाइफोसेट 41% शाकनाशी, मेढ़ों की जंगली घास के नियंत्रण के लिए।",
+      "en": "Affordable Glyphosate 41% SL formulation for clearing wild weeds and grasses."
+    },
+    "details": {
+      "hi": "खाली पड़े खेतों की मोथा, दूब और अन्य जंगली घास को नष्ट करने के लिए एक बजट-अनुकूल विकल्प जो बेहतरीन परिणाम देता है।",
+      "en": "Budget-friendly weed control chemical targeting active perennial weeds in open fields."
+    },
+    "usage": {
+      "hi": "150 मिलीलीटर प्रति 15 लीटर पानी में घोल बनाकर स्प्रे करें।",
+      "en": "150 ml per 15 liters of water sprayed evenly on weeds."
+    },
+    "image": "https://cdn.shopify.com/s/files/1/0722/2059/files/Reserved_ImageAttachment__13___ProductImage1_32___dcd7175898214baaba3330f439844dc8_1___1.jpg?v=1771930823",
+    "price": "उचित दरों पर उपलब्ध / Contact for Price",
+    "packing": "1 Litre Bottle",
+    "brand": "Reputed Brands",
+    "inStock": true,
+    "featured": false,
+    "tags": [
+      "Glyphosate",
+      "Weeds Control"
+    ],
+    "functioning": {
+      "hi": "गैर-चयनात्मक प्रणालीगत शाकनाशी, जो खरपतवारों में आवश्यक अमीनो एसिड संश्लेषण को रोकता है और मेढ़ों पर उगी जंगली घास को खत्म करता है।",
+      "en": "Economic systemic herbicide. Inhibits EPSP synthase in weeds, resulting in cellular breakdown and drying up of the weed canopy."
+    }
+  },
+  {
+    "id": "prod-18",
+    "name": {
+      "hi": "ग्लाइसिल 41% (Glycil 41% SL)",
+      "en": "Glycil 41% SL Herbicide"
+    },
+    "category": "herbicide",
+    "categoryName": {
+      "hi": "खरपतवार नाशक (Herbicide)",
+      "en": "Herbicide"
+    },
+    "description": {
+      "hi": "जंगली झाड़ियों और मुश्किल घास-फूस को सुखाने के लिए अत्यधिक असरदार ग्लाइफोसेट शाकनाशी।",
+      "en": "Highly effective Glyphosate 41% formulation for clearing fields and channels."
+    },
+    "details": {
+      "hi": "दूब घास, मोथा घास और मेढ़ों की झाड़ियों को जड़ से सुखाने के लिए लिक्विड दवा जो मिट्टी पर बुरा असर छोड़े बिना घास खत्म करती है।",
+      "en": "Systemic herbicide targeting both annual and perennial grasses. Quickly absorbed by green foliage."
+    },
+    "usage": {
+      "hi": "1 लीटर दवा 150 लीटर पानी में मिलाकर खाली खेतों या नालियों की घास पर स्प्रे करें।",
+      "en": "1 Liter in 150 liters of water sprayed directly on green grass."
+    },
+    "image": "https://cdn.shopify.com/s/files/1/0722/2059/files/glycel-herbicide-1-file-5005.jpg?v=1737432186",
+    "price": "उचित दरों पर उपलब्ध / Contact for Price",
+    "packing": "1 Litre Bottle",
+    "brand": "Reputed Brands",
+    "inStock": true,
+    "featured": false,
+    "tags": [
+      "Glyphosate",
+      "Herbicide"
+    ],
+    "functioning": {
+      "hi": "खरपतवारों की रस प्रवाह प्रणाली में मिलकर भोजन बनाने की क्रिया को बंद करता है। बागानों और खेत की सीमाओं पर घास नियंत्रण के लिए उत्तम है।",
+      "en": "Systemic herbicide widely used for targeted weed control along bunds, channels, and orchards without affecting soil structure."
+    }
+  },
+  {
+    "id": "prod-19",
+    "name": {
+      "hi": "बायर वायगो (Bayer Vayego)",
+      "en": "Bayer Vayego (CTPR 18.5% SC)"
+    },
+    "category": "insecticides",
+    "categoryName": {
+      "hi": "कीटनाशक (Insecticide)",
+      "en": "Insecticide"
+    },
+    "description": {
+      "hi": "फसलों में सुंडी, इल्ली और तना छेदक कीटों के नियंत्रण के लिए बायर की उन्नत प्रणालीगत कीटनाशक।",
+      "en": "Bayer's advanced insecticide containing Tetraniliprole 18.25% (CTPR) for control of stem borers and caterpillars."
+    },
+    "details": {
+      "hi": "धान के तना छेदक (Stem Borer) और मक्के के फॉल आर्मीवॉर्म (Fall Armyworm) जैसी खतरनाक सुंडियों को खत्म करने के लिए बायर की सबसे ताकतवर दवा। तने को सुरक्षित रखती है।",
+      "en": "Highly effective systemic insecticide targeting lepidopteran pests like Fall Armyworm in Maize and Stem Borer in Paddy. Long-lasting protection."
+    },
+    "usage": {
+      "hi": "100 मिलीलीटर प्रति एकड़, 150-200 लीटर पानी में मिलाकर स्प्रे करें।",
+      "en": "100 ml per acre dissolved in 150-200 liters of water sprayed onto crops."
+    },
+    "image": "https://cdn.shopify.com/s/files/1/0722/2059/files/vayego-insecticide-file-10232.webp?v=1737473541",
+    "price": "उचित दरों पर उपलब्ध / Contact for Price",
+    "packing": "100 ml / 250 ml",
+    "brand": "Bayer",
+    "inStock": true,
+    "featured": true,
+    "tags": [
+      "Vayego",
+      "Bayer",
+      "Caterpillar",
+      "Stem Borer",
+      "Paddy",
+      "Maize"
+    ],
+    "functioning": {
+      "hi": "मांसपेशियों के पक्षाघात (Muscle Paralysis) द्वारा काम करता है। धान के तना छेदक (Stem Borer) और मक्के की सुंडी को खाते ही यह निष्क्रिय कर देता है।",
+      "en": "Ryanodine receptor modulator. Causes muscular paralysis in target lepidopteran pests (stem borers, fall armyworms), leading to instant feeding cessation."
+    }
+  },
+  {
+    "id": "prod-20",
+    "name": {
+      "hi": "इमिडाक्लोप्रिड 17.8% (Imidacloprid 17.8% SL)",
+      "en": "Imidacloprid 17.8% SL"
+    },
+    "category": "insecticides",
+    "categoryName": {
+      "hi": "कीटनाशक (Insecticide)",
+      "en": "Insecticide"
+    },
+    "description": {
+      "hi": "तेले, माहो, थ्रिप्स और रस चूसने वाले कीटों के नियंत्रण के लिए सिस्टेमिक कीटनाशक दवा।",
+      "en": "Systemic insecticide for controlling sucking pests like aphids, jassids, thrips, and whiteflies."
+    },
+    "details": {
+      "hi": "यह पौधों में अवशोषित होकर पत्तियों का रस चूसने वाले हानिकारक कीटों को तुरंत नष्ट करती है। कपास, सब्जियों और मिर्च की फसलों के लिए अत्यंत असरदार।",
+      "en": "Systemic action protects crops from juice-sucking insects. Widely used on chili, vegetables, and cotton."
+    },
+    "usage": {
+      "hi": "50-100 मिलीलीटर प्रति 150 लीटर पानी में मिलाकर प्रति एकड़ स्प्रे करें।",
+      "en": "50-100 ml per 150 liters of water sprayed per acre."
+    },
+    "image": "https://5.imimg.com/data5/SELLER/Default/2026/1/573733992/CN/SY/SO/28154989/250ml-bayer-confidor-systemic-insecticide.webp",
+    "price": "उचित दरों पर उपलब्ध / Contact for Price",
+    "packing": "100 ml / 250 ml",
+    "brand": "Reputed Brands",
+    "inStock": true,
+    "featured": true,
+    "tags": [
+      "Imidacloprid",
+      "Sucking Pests",
+      "Confidor",
+      "Foliar Spray"
+    ],
+    "functioning": {
+      "hi": "प्रणालीगत कीटनाशक जो रस चूसने वाले कीटों (जैसे तेले, थ्रिप्स, माहो) के तंत्रिका तंत्र को बाधित करता है, जिससे कीट तुरंत फसल को नुकसान पहुंचाना बंद कर देते हैं।",
+      "en": "Systemic neonicotinoid. Blocks nicotinic acetylcholine receptors in sucking pests, protecting foliage from aphids, thrips, and whiteflies."
+    }
+  },
+  {
+    "id": "prod-21",
+    "name": {
+      "hi": "इमामेक्टिन बेंजोएट (Emamectin Benzoate 5% SG)",
+      "en": "Emamectin Benzoate 5% SG"
+    },
+    "category": "insecticides",
+    "categoryName": {
+      "hi": "कीटनाशक (Insecticide)",
+      "en": "Insecticide"
+    },
+    "description": {
+      "hi": "सब्जियों और फसलों में लगने वाली सभी प्रकार की सुंडी (इल्ली) के नियंत्रण के लिए पानी में घुलनशील दानेदार दवा।",
+      "en": "Water soluble granular formulation to control caterpillars and bollworms in vegetables and crops."
+    },
+    "details": {
+      "hi": "यह दवा सुंडियों के तंत्रिका तंत्र को ब्लॉक कर देती है जिससे वे फसल को काटना तुरंत बंद कर देती हैं और 2-3 दिन में पूरी तरह खत्म हो जाती हैं।",
+      "en": "Targets Diamondback moth, fruit borers, and bollworms. Stomach action blocks insect feeding instantly."
+    },
+    "usage": {
+      "hi": "80-100 ग्राम प्रति एकड़ 150 लीटर पानी में मिलाकर फसल पर स्प्रे करें।",
+      "en": "80-100g per acre mixed with 150 liters of water foliar application."
+    },
+    "image": "https://cdn.shopify.com/s/files/1/0722/2059/files/proclaim-insecticide-file-4614.webp?v=1737471428",
+    "price": "उचित दरों पर उपलब्ध / Contact for Price",
+    "packing": "100g / 250g Pack",
+    "brand": "Reputed Brands",
+    "inStock": true,
+    "featured": false,
+    "tags": [
+      "Caterpillar",
+      "Vegetables",
+      "Emamectin"
+    ],
+    "functioning": {
+      "hi": "कीटों के तंत्रिका तंत्र को ब्लॉक करता है। इसके संपर्क में आते ही सुंडियां (इल्ली) पत्तियां खाना बंद कर देती हैं और 24-48 घंटों में समाप्त हो जाती हैं।",
+      "en": "Chloride channel activator. Disrupts nerve signals in caterpillars (bollworms, leaf folders). Pests stop feeding instantly and die within 2 days."
+    }
+  },
+  {
+    "id": "prod-22",
+    "name": {
+      "hi": "क्लोरोपायरीफॉस 50% (Chlorpyriphos 50% + Cypermethrin 5%)",
+      "en": "Chlorpyriphos 50% + Cypermethrin 5% EC"
+    },
+    "category": "insecticides",
+    "categoryName": {
+      "hi": "कीटनाशक (Insecticide)",
+      "en": "Insecticide"
+    },
+    "description": {
+      "hi": "तनाव छेदक, सुंडी और मिट्टी के कीड़ों (दीमक) को खत्म करने के लिए दोहरी ताकत वाला कीटनाशक।",
+      "en": "Combination insecticide for contact and systemic control of chewing and sucking pests, including termites."
+    },
+    "details": {
+      "hi": "क्लोरोपायरीफॉस और साइपरमेथ्रिन का यह मिश्रण संपर्क और पेट क्रिया द्वारा काम करता है। खेतों में दीमक (Termite) और सुंडी के हमले को तुरंत रोकता है।",
+      "en": "Knockdown combination of Chlorpyriphos 50% and Cypermethrin 5% EC. Targets borers, caterpillars, and soil termites."
+    },
+    "usage": {
+      "hi": "300-400 मिलीलीटर प्रति एकड़ पर्याप्त पानी में घोलकर छिड़काव करें।",
+      "en": "300-400 ml per acre diluted in 150 liters of water."
+    },
+    "image": "https://dujjhct8zer0r.cloudfront.net/media/prod_image/6777538861759917604.webp",
+    "price": "उचित दरों पर उपलब्ध / Contact for Price",
+    "packing": "500 ml / 1 Litre",
+    "brand": "Reputed Brands",
+    "inStock": true,
+    "featured": false,
+    "tags": [
+      "Termite",
+      " दीमक",
+      "Cypermethrin",
+      "Borers"
+    ],
+    "functioning": {
+      "hi": "दोहरा संपर्क और पेट का जहर। यह मिट्टी में मौजूद दीमक और फसलों की सुंडियों को स्पर्श व वास द्वारा तुरंत नष्ट कर देता है (नॉकडाउन प्रभाव)।",
+      "en": "Organophosphate & Pyrethroid combo. Delivers immediate knockdown through contact, stomach, and fumigant action against borers and termites."
+    }
+  },
+  {
+    "id": "prod-23",
+    "name": {
+      "hi": "बायर सोलोमन कीटनाशक (Bayer Solomon)",
+      "en": "Bayer Solomon Insecticide"
+    },
+    "category": "insecticides",
+    "categoryName": {
+      "hi": "कीटनाशक (Insecticide)",
+      "en": "Insecticide"
+    },
+    "description": {
+      "hi": "सब्जियों और फसलों के तेले, थ्रिप्स और गर्डल बीटल के नियंत्रण के लिए बायर का प्रीमियम दोहरे प्रभाव वाला कीटनाशक।",
+      "en": "Bayer's premium combination insecticide featuring Beta-cyfluthrin and Imidacloprid for instant knockdown."
+    },
+    "details": {
+      "hi": "बायर सोलोमन में दोहरी क्रिया है जो कीटों को तुरंत लकवा मारती है और लंबे समय तक फसल को चूसने और चबाने वाले कीड़ों से सुरक्षा प्रदान करती है।",
+      "en": "Solomon combines systemic and contact properties. Delivers quick knockdown and long-lasting control of girdle beetles and leafhoppers."
+    },
+    "usage": {
+      "hi": "150-200 मिलीलीटर प्रति एकड़ छिड़काव करें (फसल रोग अनुसार)।",
+      "en": "150-200 ml per acre dissolved in 150-200 liters of water."
+    },
+    "image": "https://cdn.shopify.com/s/files/1/0722/2059/files/solomon-file-782.jpg?v=1739884630",
+    "price": "उचित दरों पर उपलब्ध / Contact for Price",
+    "packing": "100 ml / 250 ml",
+    "brand": "Bayer",
+    "inStock": true,
+    "featured": true,
+    "tags": [
+      "Bayer",
+      "Solomon",
+      "Knockdown",
+      "Soybean",
+      "Vegetables"
+    ],
+    "functioning": {
+      "hi": "बीटा-सायफ्लुथ्रिन (संपर्क) और इमिडाक्लोप्रिड (सिस्टेमिक) का मिश्रण। यह रस चूसने और चबाने वाले कीटों को तुरंत लकवा मारता है और लंबे समय तक सुरक्षा देता है।",
+      "en": "Combines contact knockdown of Beta-cyfluthrin with long-lasting systemic action of Imidacloprid. Controls hard-to-kill pests like girdle beetles."
+    }
+  },
+  {
+    "id": "prod-24",
+    "name": {
+      "hi": "धान बीज 1692 (Paddy Seed 1692)",
+      "en": "Paddy Seed 1692"
+    },
+    "category": "seeds",
+    "subCategory": "paddy",
+    "categoryName": {
+      "hi": "धान के बीज (Paddy Seeds)",
+      "en": "Paddy Seeds"
+    },
+    "description": {
+      "hi": "कम समय में पकने वाली, बेहतरीन बासमती सुगंध और पतले दानों वाली धान की उन्नत किस्म।",
+      "en": "Early maturing, aromatic basmati paddy seed variety with slender long grains."
+    },
+    "details": {
+      "hi": "पूंसा बासमती 1692 धान की एक नई किस्म है जो 110-115 दिनों में कटाई के लिए तैयार हो जाती है। यह गिरने के प्रति प्रतिरोधी है और इसकी पैदावार बहुत अच्छी है।",
+      "en": "Pusa Basmati 1692 matures in just 110-115 days. Lodging-resistant, high yielding variety producing premium quality long rice."
+    },
+    "usage": {
+      "hi": "नर्सरी रोपाई हेतु 5-6 किलोग्राम बीज प्रति एकड़ प्रयोग करें।",
+      "en": "5-6 Kg seeds per acre for nursery preparation."
+    },
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQG8hTRr-izg0JBZVZzv8GqdpO1dVP9kfs27A&s",
+    "price": "उचित दरों पर उपलब्ध / Contact for Price",
+    "packing": "5 Kg Bag",
+    "brand": "Certified Seeds",
+    "inStock": true,
+    "featured": true,
+    "tags": [
+      "Paddy",
+      "Kharif",
+      "Basmati",
+      "1692",
+      "Seeds"
+    ],
+    "functioning": {
+      "hi": "कम समय (110-115 दिन) में पकने वाली सुगंधित बासमती किस्म। यह आलू-मटर बुवाई के लिए खेत जल्दी खाली करती है और गिरने के प्रति प्रतिरोधी है।",
+      "en": "Early-maturing aromatic Basmati rice. Freeing fields in 110-115 days allows timely sowing of winter potato crops. Features high lodging resistance."
+    }
+  },
+  {
+    "id": "prod-25",
+    "name": {
+      "hi": "धान बीज 1718 (Paddy Seed 1718)",
+      "en": "Paddy Seed 1718"
+    },
+    "category": "seeds",
+    "subCategory": "paddy",
+    "categoryName": {
+      "hi": "धान के बीज (Paddy Seeds)",
+      "en": "Paddy Seeds"
+    },
+    "description": {
+      "hi": "ब्लाइट बीमारी के प्रति प्रतिरोधी, बासमती 1121 का उन्नत और अधिक उपज देने वाला विकल्प।",
+      "en": "Bacterial leaf blight resistant basmati variety. Improved version of traditional 1121."
+    },
+    "details": {
+      "hi": "1718 धान की फसल में जीवाणु जनित झुलसा (Blight) रोग नहीं लगता। इसके दाने लंबे, खुशबूदार होते हैं और पकने पर टूटते नहीं हैं।",
+      "en": "Resistant to Bacterial Leaf Blight. Retains the elite elongation and aroma of 1121 Basmati with significantly higher grain yield."
+    },
+    "usage": {
+      "hi": "नर्सरी बुवाई के लिए 5-6 किलोग्राम बीज प्रति एकड़।",
+      "en": "5-6 Kg seeds per acre for nursery bed sowing."
+    },
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkCIL8tDASvCmwaOQZPyEZQGSwCTYFz3lJ5g&s",
+    "price": "उचित दरों पर उपलब्ध / Contact for Price",
+    "packing": "5 Kg Bag",
+    "brand": "Certified Seeds",
+    "inStock": true,
+    "featured": false,
+    "tags": [
+      "Basmati",
+      "Paddy",
+      "Kharif",
+      "1718",
+      "Blight Resistant"
+    ],
+    "functioning": {
+      "hi": "जीवाणु जनित झुलसा (Blight) बीमारी के प्रति प्रतिरोधी। यह बारिश में भी बिना बीमारी के अच्छा उत्पादन देती है और पकाने पर दानों की लंबाई बढ़िया रहती है।",
+      "en": "Bacterial Leaf Blight resistant Basmati variety. Ideal version of Pusa 1121 with enhanced grain yield and premium aromatic elongation."
+    }
+  },
+  {
+    "id": "prod-26",
+    "name": {
+      "hi": "धान बीज 1509 (Paddy Seed 1509)",
+      "en": "Paddy Seed 1509"
+    },
+    "category": "seeds",
+    "subCategory": "paddy",
+    "categoryName": {
+      "hi": "धान के बीज (Paddy Seeds)",
+      "en": "Paddy Seeds"
+    },
+    "description": {
+      "hi": "सबसे कम दिनों (120 दिन) में पकने वाली सुगंधित पूसा बासमती धान की अत्यधिक लोकप्रिय किस्म।",
+      "en": "Very popular aromatic Pusa Basmati paddy seed variety maturing within 120 days."
+    },
+    "details": {
+      "hi": "कम पानी और कम समय की वजह से यह किसानों का पसंदीदा बासमती धान है। कटाई के बाद किसान आसानी से आलू या मटर की बुवाई समय पर कर सकते हैं।",
+      "en": "Early harvesting window allows farmers to cultivate potato or green pea crops in the field on time. Requires less water."
+    },
+    "usage": {
+      "hi": "प्रति एकड़ नर्सरी के लिए 5-6 किलोग्राम बीज।",
+      "en": "5-6 Kg seed rate per acre for standard cultivation."
+    },
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdod6PXh-CeS13VCzIj7OYgcynb6CEKtab4w&s",
+    "price": "उचित दरों पर उपलब्ध / Contact for Price",
+    "packing": "5 Kg Bag",
+    "brand": "Certified Seeds",
+    "inStock": true,
+    "featured": true,
+    "tags": [
+      "Basmati",
+      "Paddy",
+      "Kharif",
+      "1509",
+      "Fast Crop Rotation"
+    ],
+    "functioning": {
+      "hi": "120 दिनों में पकने वाली प्रसिद्ध बासमती किस्म। कम पानी और कम समय के कारण लागत घटाती है और मंडी में इसके खुशबूदार चावल का ऊंचा भाव मिलता है।",
+      "en": "High-yielding early Basmati maturing in 120 days. Reduces irrigation cost and water usage while maintaining elite Basmati grain characteristics."
+    }
+  },
+  {
+    "id": "prod-27",
+    "name": {
+      "hi": "धान ताज बीज (Paddy Seed Taj)",
+      "en": "Paddy Seed Taj"
+    },
+    "category": "seeds",
+    "subCategory": "paddy",
+    "categoryName": {
+      "hi": "धान के बीज (Paddy Seeds)",
+      "en": "Paddy Seeds"
+    },
+    "description": {
+      "hi": "मजबूत तना, अधिक फुटाव और मध्यम-लंबे दानों वाली उन्नत किस्म का धान बीज।",
+      "en": "Sturdy stem, high tillering capability and medium-long grains variety."
+    },
+    "details": {
+      "hi": "यह किस्म धान की विपरीत मौसम परिस्थितियों को सहने की क्षमता रखती है। इसके तने मजबूत होते हैं जिससे तेज हवाओं में फसल गिरती नहीं है। दानों का भराव अच्छा होता है।",
+      "en": "Taj variety is popular for weather resilience. Stiff straws prevent lodging. High milling recovery rate."
+    },
+    "usage": {
+      "hi": "फसल नियमावली अनुसार नर्सरी तैयार करें।",
+      "en": "Use recommended seed rate for nursery transplanting."
+    },
+    "image": "https://m.media-amazon.com/images/I/61HgVR9TlXL.jpg",
+    "price": "उचित दरों पर उपलब्ध / Contact for Price",
+    "packing": "10 Kg Bag",
+    "brand": "Reputed Brands",
+    "inStock": true,
+    "featured": false,
+    "tags": [
+      "Paddy",
+      "Taj",
+      "Resilient",
+      "Kharif"
+    ],
+    "functioning": {
+      "hi": "विपरीत मौसम और तेज हवाओं को सहने की क्षमता। इसका मजबूत तना फसल गिरने नहीं देता और दानों का भराव अंत तक बहुत बढ़िया होता है।",
+      "en": "Robust medium-grain paddy variety with rigid straws. Exhibits excellent lodging resistance during monsoon winds and yields heavily."
+    }
+  },
+  {
+    "id": "prod-28",
+    "name": {
+      "hi": "धान 6444 गोल्ड (Paddy Seed 6444 Gold)",
+      "en": "Paddy Seed 6444 Gold"
+    },
+    "category": "seeds",
+    "subCategory": "paddy",
+    "categoryName": {
+      "hi": "धान के बीज (Paddy Seeds)",
+      "en": "Paddy Seeds"
+    },
+    "description": {
+      "hi": "भारत की सबसे भरोसेमंद हाइब्रिड धान किस्म, जो देती है बंपर पैदावार और सूखे के प्रति सहनशीलता।",
+      "en": "India's most trusted hybrid paddy seed variety ensuring record yields and drought tolerance."
+    },
+    "details": {
+      "hi": "बायर अरिहंत 6444 गोल्ड हाइब्रिड धान का एक मानक है। यह अधिक कल्ले निकालने, लंबी बालियों और बीएलबी (BLB) बीमारी के प्रति उच्च प्रतिरोधी होने के लिए प्रसिद्ध है।",
+      "en": "Bayer Arize 6444 Gold is a benchmark in hybrid rice technology. Features robust tillering, dense panicles, and high resistance to Bacterial Leaf Blight."
+    },
+    "usage": {
+      "hi": "रोपाई के लिए 6 किलोग्राम प्रति एकड़ हाइब्रिड बीज प्रयोग करें।",
+      "en": "6 Kg hybrid seed rate per acre for nursery preparation."
+    },
+    "image": "https://tse2.mm.bing.net/th/id/OIP.NXBvZtKlXk0drxn_pJceGAAAAA?pid=Api&P=0&h=180",
+    "price": "उचित दरों पर उपलब्ध / Contact for Price",
+    "packing": "3 Kg / 6 Kg Pack",
+    "brand": "Bayer Arize",
+    "inStock": true,
+    "featured": true,
+    "tags": [
+      "Hybrid",
+      "Paddy",
+      "Arize",
+      "6444 Gold",
+      "Bumper Yield"
+    ],
+    "functioning": {
+      "hi": "हाइब्रिड धान का राजा। इसमें जड़ों का गहरा विस्तार होता है, कल्ले अत्यधिक निकलते हैं, और यह बीएलबी (झुलसा) रोग के प्रति अत्यधिक प्रतिरोधी है।",
+      "en": "Legendary hybrid rice with strong root anchorage. Features massive tillering capacity and high resistance to Bacterial Leaf Blight."
+    }
+  },
+  {
+    "id": "prod-29",
+    "name": {
+      "hi": "डेकाल्ब 9108 प्लस मक्का (Dekalb 9108 Plus)",
+      "en": "Dekalb 9108 Plus Maize"
+    },
+    "category": "seeds",
+    "subCategory": "maize",
+    "categoryName": {
+      "hi": "मक्का के बीज (Maize Seeds)",
+      "en": "Maize Seeds"
+    },
+    "description": {
+      "hi": "लाल-चमकदार दानों और गजब की पैदावार देने वाला बायर का प्रसिद्ध मक्का हाइब्रिड।",
+      "en": "Bayer's famous high yielding hybrid maize seed producing shiny reddish-orange grains."
+    },
+    "details": {
+      "hi": "यह मक्का हाइब्रिड सूखा सहने की क्षमता रखता है। इसके भुट्टे अंत तक दानों से भरे रहते हैं और दाने ठोस व भारी होते हैं, जिससे बाजार में बेहतरीन भाव मिलता है।",
+      "en": "High grain weight and deep orange-red grain color fetching premium market prices. Resilient to moisture stress during grain filling."
+    },
+    "usage": {
+      "hi": "7-8 किलोग्राम बीज प्रति एकड़ (लाइन से लाइन बुवाई हेतु)।",
+      "en": "7-8 Kg seeds per acre for row-to-row sowing."
+    },
+    "image": "https://dujjhct8zer0r.cloudfront.net/media/prod_image/6160594401753680333.webp",
+    "price": "उचित दरों पर उपलब्ध / Contact for Price",
+    "packing": "4 Kg Pack",
+    "brand": "Bayer Dekalb",
+    "inStock": true,
+    "featured": true,
+    "tags": [
+      "Maize",
+      "Kharif",
+      "Dekalb",
+      "9108",
+      "Hybrid"
+    ],
+    "functioning": {
+      "hi": "डेकाल्ब मक्का हाइब्रिड जो भुट्टों में ऊपर तक दानों का पूरा भराव करता है। सूखा सहने की क्षमता रखता है और दाने वजनदार तथा गहरे लाल-चमकदार होते हैं।",
+      "en": "Maize hybrid designed for high stress tolerance. Produces dense cob filling with heavy orange-red grains that fetch premium market prices."
+    }
+  },
+  {
+    "id": "prod-30",
+    "name": {
+      "hi": "डेकाल्ब 9248 मक्का बीज (Dekalb 9248)",
+      "en": "Dekalb 9248 Maize Seed"
+    },
+    "category": "seeds",
+    "subCategory": "maize",
+    "categoryName": {
+      "hi": "मक्का के बीज (Maize Seeds)",
+      "en": "Maize Seeds"
+    },
+    "description": {
+      "hi": "मजबूत तना, अधिक कल्ले और रोग मुक्त भारी पैदावार देने वाला मक्का बीज।",
+      "en": "Sturdy crop stand, excellent tip-filling, and disease tolerance."
+    },
+    "details": {
+      "hi": "डेकाल्ब 9248 मक्का खरीफ और रबी दोनों मौसमों के लिए उपयुक्त है। इसके भुट्टे आकर्षक आकार के होते हैं और दानों का भराव ऊपर तक रहता है।",
+      "en": "Multi-season hybrid corn variety. Produces large cob sizes with high shell recovery and uniform yellow grain color."
+    },
+    "usage": {
+      "hi": "7-8 किलोग्राम बीज प्रति एकड़।",
+      "en": "7-8 Kg seeds per acre."
+    },
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe7Lk6zlVYgZkXzPqjX4nURmO3M3l5Kre7xQ&s",
+    "price": "उचित दरों पर उपलब्ध / Contact for Price",
+    "packing": "4 Kg Pack",
+    "brand": "Bayer Dekalb",
+    "inStock": true,
+    "featured": false,
+    "tags": [
+      "Maize",
+      "Dekalb",
+      "9248",
+      "Cobs"
+    ],
+    "functioning": {
+      "hi": "दोहरे मौसम (खरीफ-रबी) के लिए अनुकूल। विपरीत तापमान में भी इसके भुट्टों का साइज बड़ा रहता है और बीज ठोस बनते हैं जिससे वजन ज्यादा मिलता है।",
+      "en": "Highly adaptable dual-season corn hybrid. Maintains high shell recovery and uniform yellow grain texture under temperature variations."
+    }
+  },
+  {
+    "id": "prod-31",
+    "name": {
+      "hi": "पायनियर मक्का 1899 (Pioneer 1899)",
+      "en": "Pioneer 1899 Maize"
+    },
+    "category": "seeds",
+    "subCategory": "maize",
+    "categoryName": {
+      "hi": "मक्का के बीज (Maize Seeds)",
+      "en": "Maize Seeds"
+    },
+    "description": {
+      "hi": "रबी सीजन में ऐतिहासिक पैदावार और भारी दानों के लिए पायनियर का नंबर 1 मक्का बीज।",
+      "en": "Pioneer's top hybrid maize seed for Rabi season, famous for heavy grain weight."
+    },
+    "details": {
+      "hi": "उत्तर प्रदेश के रबी सीजन के लिए सबसे लोकप्रिय मक्का। इसके पौधे गिरने के प्रति अत्यधिक प्रतिरोधी होते हैं और दानों का भराव शानदार होता है।",
+      "en": "The gold standard for Rabi corn in Northern India. Superior stalk strength prevents lodging under winter wind stress. Deep kernel depth."
+    },
+    "usage": {
+      "hi": "8 किलोग्राम बीज प्रति एकड़ बुवाई करें।",
+      "en": "8 Kg seed rate per acre for Rabi corn."
+    },
+    "image": "https://5.imimg.com/data5/ANDROID/Default/2026/2/583717126/WX/FJ/GI/70895031/product-jpeg.jpeg",
+    "price": "उचित दरों पर उपलब्ध / Contact for Price",
+    "packing": "4 Kg Pack",
+    "brand": "Pioneer (Corteva)",
+    "inStock": true,
+    "featured": true,
+    "tags": [
+      "Maize",
+      "Rabi",
+      "Pioneer",
+      "1899",
+      "Heavy Grain"
+    ],
+    "functioning": {
+      "hi": "रबी (सर्दियों) सीजन की सबसे प्रसिद्ध किस्म। यह ठंड और कोहरे को सहन कर भारी उपज देती है, और इसके पौधे मजबूत तने के कारण गिरते नहीं हैं।",
+      "en": "Top Rabi corn hybrid. Possesses supreme stalk strength and cold tolerance, producing deeply set, heavy grain kernels with maximum cob weight."
+    }
+  },
+  {
+    "id": "prod-32",
+    "name": {
+      "hi": "पायनियर मक्का 1891 (Pioneer 1891)",
+      "en": "Pioneer 1891 Maize Seed"
+    },
+    "category": "seeds",
+    "subCategory": "maize",
+    "categoryName": {
+      "hi": "मक्का के बीज (Maize Seeds)",
+      "en": "Maize Seeds"
+    },
+    "description": {
+      "hi": "कम पानी और शुष्क परिस्थितियों में भी स्थिर पैदावार देने वाला मक्का हाइब्रिड।",
+      "en": "Resilient maize hybrid delivering consistent yields even in rainfed conditions."
+    },
+    "details": {
+      "hi": "पायनियर 1891 विपरीत तापमान और पानी की कमी की स्थिति में भी भुट्टों में दाना भरने की क्षमता बनाए रखता है। जल्दी तैयार होने वाली किस्म।",
+      "en": "Excellent drought stress tolerance. Uniform cob placement and quick crop drying behavior."
+    },
+    "usage": {
+      "hi": "7.5 किलोग्राम बीज प्रति एकड़।",
+      "en": "7.5 Kg seed rate per acre."
+    },
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9jiL6yjdSqaoogXwgvHHFHG3GfjPlBJCSiQ&s",
+    "price": "उचित दरों पर उपलब्ध / Contact for Price",
+    "packing": "4 Kg Pack",
+    "brand": "Pioneer (Corteva)",
+    "inStock": true,
+    "featured": false,
+    "tags": [
+      "Maize",
+      "Pioneer",
+      "1891",
+      "Drought Resistant"
+    ],
+    "functioning": {
+      "hi": "कम पानी व शुष्क मौसम में भी भुट्टों में दानों का भराव करने की असाधारण क्षमता। इसके दाने जल्दी सूखते हैं जिससे कटाई समय पर हो जाती है।",
+      "en": "Maize hybrid engineered for moisture stress areas. Features rapid grain dry-down, enabling early harvest and field preparation for next crop."
+    }
+  },
+  {
+    "id": "prod-33",
+    "name": {
+      "hi": "जीनोमिक्स 301 मक्का (Genomix 301)",
+      "en": "Genomix 301 Maize Seed"
+    },
+    "category": "seeds",
+    "subCategory": "maize",
+    "categoryName": {
+      "hi": "मक्का के बीज (Maize Seeds)",
+      "en": "Maize Seeds"
+    },
+    "description": {
+      "hi": "चमकीले पीले दानों और उच्च चारे मूल्य (Dual Purpose) वाला हाइब्रिड मक्का।",
+      "en": "Dual purpose hybrid maize featuring golden yellow grains and high silage/fodder value."
+    },
+    "details": {
+      "hi": "यह किस्म दानों के साथ-साथ पशुओं के चारे (Silage) के लिए भी उपयुक्त है। इसके तने और पत्तियां कटाई के समय तक हरे रहते हैं।",
+      "en": "Produces bold grains alongside succulent green fodder stalks at harvest time. Preferred for dairy feed silage."
+    },
+    "usage": {
+      "hi": "8 किलोग्राम प्रति एकड़ बुवाई करें।",
+      "en": "8 Kg seed rate per acre for silage or grain production."
+    },
+    "image": "https://5.imimg.com/data5/ANDROID/Default/2024/2/382579901/NZ/EG/ND/23796059/product-jpeg.jpg",
+    "price": "उचित दरों पर उपलब्ध / Contact for Price",
+    "packing": "4 Kg Pack",
+    "brand": "Genomix Seeds",
+    "inStock": true,
+    "featured": false,
+    "tags": [
+      "Maize",
+      "Silage",
+      "Fodder",
+      "Genomix"
+    ],
+    "functioning": {
+      "hi": "दोहरा लाभ देने वाला हाइब्रिड। यह भारी सुनहरे दानों के साथ-साथ पशुओं के चारे (Silage) के लिए हरा तना प्रदान करता है जो अंत तक सूखा नहीं पड़ता।",
+      "en": "Dual-purpose maize hybrid. Yields dense grain cobs alongside high-digestibility stay-green stalks, optimal for preparing nutritious cattle silage."
+    }
+  },
+  {
+    "id": "prod-34",
+    "name": {
+      "hi": "श्रीराम सुपर 303 गेहूं (Shriram Super 303)",
+      "en": "Shriram Super 303 Wheat"
+    },
+    "category": "seeds",
+    "subCategory": "wheat",
+    "categoryName": {
+      "hi": "गेहूं के बीज (Wheat Seeds)",
+      "en": "Wheat Seeds"
+    },
+    "description": {
+      "hi": "भारत की सर्वाधिक बिकने वाली और किसानों की सबसे पसंदीदा रिकॉर्ड उत्पादक गेहूं किस्म।",
+      "en": "North India's highest yielding and most popular wheat seed variety."
+    },
+    "details": {
+      "hi": "डीसीएम श्रीराम का 'सुपर 303' गेहूं अपने मोटे दानों, अधिक कल्लों के फुटाव और गर्म हवाओं (Terminal Heat) को सहने की क्षमता के लिए प्रसिद्ध है। चपाती बनाने के लिए सर्वोत्तम।",
+      "en": "Shriram Super 303 Wheat produces bold, lustrous grains and high tillering. Exceptional heat tolerance during maturity stage. Great baking quality."
+    },
+    "usage": {
+      "hi": "समय पर बुवाई हेतु 40 किलोग्राम प्रति एकड़ (नवंबर माह में)।",
+      "en": "40 Kg per acre for timely sowing in November."
+    },
+    "image": "https://shriramfarmsolutions.com/wp-content/uploads/2024/08/Shriram-Super-303.png",
+    "price": "उचित दरों पर उपलब्ध / Contact for Price",
+    "packing": "40 Kg Bag",
+    "brand": "Shriram Seeds",
+    "inStock": true,
+    "featured": true,
+    "tags": [
+      "Wheat",
+      "Rabi",
+      "Shriram",
+      "303",
+      "Bumper Yield"
+    ],
+    "functioning": {
+      "hi": "मोटे चमकदार दानों और अधिक फुटाव वाली गेहूं किस्म। मार्च में चलने वाली गर्म हवाओं (Terminal Heat) को सहन कर दानों को सिकुड़ने नहीं देता है।",
+      "en": "Record-yielding wheat variety. Highly tolerant to terminal heat stress in March, preventing grain shriveling. Produces lustrous bold grains."
+    }
+  },
+  {
+    "id": "prod-35",
+    "name": {
+      "hi": "इंडोरामा अन्नपूर्णा गेहूं (Indorama Annapurna)",
+      "en": "Indorama Annapurna Wheat"
+    },
+    "category": "seeds",
+    "subCategory": "wheat",
+    "categoryName": {
+      "hi": "गेहूं के बीज (Wheat Seeds)",
+      "en": "Wheat Seeds"
+    },
+    "description": {
+      "hi": "गिरने के प्रतिरोधी मजबूत तने और चमकीले सुनहरे दानों वाली अन्नपूर्णा गेहूं किस्म।",
+      "en": "Lodging resistant, shiny golden grain wheat variety from Indorama."
+    },
+    "details": {
+      "hi": "अन्नपूर्णा गेहूं का तना बहुत मजबूत होता है जिससे भारी बालियां होने पर भी फसल गिरती नहीं है। यह ब्लास्ट और गेरूई (Rust) रोगों के प्रति सहनशील है।",
+      "en": "Features robust stems preventing crop lodging. Tolerant to yellow rust disease. Yields uniform bold grains."
+    },
+    "usage": {
+      "hi": "40 किलोग्राम प्रति एकड़ बीज दर।",
+      "en": "40 Kg seeds per acre."
+    },
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAJnvaR8wr1Nl8R5PxNyyVzUqIl1i1tJZC5Q&s",
+    "price": "उचित दरों पर उपलब्ध / Contact for Price",
+    "packing": "40 Kg Bag",
+    "brand": "Indorama Seeds",
+    "inStock": true,
+    "featured": false,
+    "tags": [
+      "Wheat",
+      "Annapurna",
+      "Rabi",
+      "Rust Resistant"
+    ],
+    "functioning": {
+      "hi": "मजबूत तना जो भारी बालियों के बाद भी फसल को गिरने नहीं देता। यह पत्तियों की गेरूई (Rust) और झुलसा रोग के प्रति उच्च रोग प्रतिरोधकता रखता है।",
+      "en": "Sturdy internodes make this wheat variety highly lodging-resistant. Features strong genetic immunity against stripe and leaf rust diseases."
+    }
+  },
+  {
+    "id": "prod-36",
+    "name": {
+      "hi": "गेहूं बीज एचडी 343 (Wheat Seed HD 343)",
+      "en": "Wheat Seed HD 343"
+    },
+    "category": "seeds",
+    "subCategory": "wheat",
+    "categoryName": {
+      "hi": "गेहूं के बीज (Wheat Seeds)",
+      "en": "Wheat Seeds"
+    },
+    "description": {
+      "hi": "समय पर बुवाई के लिए उत्तर भारत की एक पारंपरिक और अत्यंत लोकप्रिय गेहूं किस्म।",
+      "en": "A traditional, highly trusted wheat variety HD 343 for timely sowing."
+    },
+    "details": {
+      "hi": "एचडी 343 गेहूं की बुवाई नवंबर के पहले पखवाड़े में की जाती है। यह मध्यम ऊंचाई और मजबूत बालियों वाली भरपूर भूसा (Straw) देने वाली भरोसेमंद किस्म है।",
+      "en": "HD 343 is a robust wheat variety suited for early Rabi sowing, yielding heavy grain volume and straw/fodder."
+    },
+    "usage": {
+      "hi": "40 किलोग्राम प्रति एकड़।",
+      "en": "40 Kg seed rate per acre."
+    },
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9US3X8bxC0vvvEGj3zc9jeixBFUE-CSrAuw&s",
+    "price": "उचित दरों पर उपलब्ध / Contact for Price",
+    "packing": "40 Kg Bag",
+    "brand": "Certified Seeds",
+    "inStock": true,
+    "featured": false,
+    "tags": [
+      "Wheat",
+      "HD 343",
+      "Rabi"
+    ],
+    "functioning": {
+      "hi": "समय पर बुवाई की पारंपरिक भरोसेमंद किस्म। यह सुनहरी बालियां देने के साथ-साथ पशुओं के लिए भारी मात्रा में मीठा सूखा भूसा (Straw) प्रदान करती है।",
+      "en": "Traditional wheat variety suited for early Rabi sowing. Known for reliable performance, bold grains, and high-quality straw production."
+    }
+  },
+  {
+    "id": "prod-37",
+    "name": {
+      "hi": "गेहूं बीज 502 (Wheat Seed 502)",
+      "en": "Wheat Seed 502 (HD 502)"
+    },
+    "category": "seeds",
+    "subCategory": "wheat",
+    "categoryName": {
+      "hi": "गेहूं के बीज (Wheat Seeds)",
+      "en": "Wheat Seeds"
+    },
+    "description": {
+      "hi": "झुलसा और पीली गेरूई (Yellow Rust) रोग के प्रति अत्यधिक प्रतिरोधी गेहूं की उन्नत किस्म।",
+      "en": "Advanced wheat variety with high immunity against leaf rust and leaf blight."
+    },
+    "details": {
+      "hi": "गेहूं की 502 किस्म विपरीत परिस्थितियों में भी बालियों में समान दानों का भराव सुनिश्चित करती है। रोटी बनाने के लिए इसके आटे की गुणवत्ता बहुत बढ़िया रहती है।",
+      "en": "Maintains uniform grain filling. Recommended for disease-prone regions due to high yellow rust resistance."
+    },
+    "usage": {
+      "hi": "40 किलोग्राम प्रति एकड़ बुवाई करें।",
+      "en": "40 Kg seeds per acre for drilling or broadcasting."
+    },
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvMSDAYQ5f8V6FfKVnS5AcAajqp_MDPmAVQw&s",
+    "price": "उचित दरों पर उपलब्ध / Contact for Price",
+    "packing": "40 Kg Bag",
+    "brand": "Certified Seeds",
+    "inStock": true,
+    "featured": false,
+    "tags": [
+      "Wheat",
+      "Rabi",
+      "502",
+      "Rust Resistant"
+    ],
+    "functioning": {
+      "hi": "गेहूं की फफूंद बीमारियों और पीली गेरूई (Rust) के प्रति प्रतिरोधी किस्म। पछेती (देर से) बुवाई में भी बालियों में दानों का वजन कम नहीं होने देता है।",
+      "en": "Features high immunity to leaf rusts. Designed to maintain uniform grain filling and heavy weight even under late-sown winter conditions."
+    }
+  },
+  {
+    "id": "prod-38",
+    "name": {
+      "hi": "गेहूं बीज 2967 (Wheat Seed HD 2967)",
+      "en": "Wheat Seed HD 2967"
+    },
+    "category": "seeds",
+    "subCategory": "wheat",
+    "categoryName": {
+      "hi": "गेहूं के बीज (Wheat Seeds)",
+      "en": "Wheat Seeds"
+    },
+    "description": {
+      "hi": "अत्यधिक अनुकूलन क्षमता और भारी पैदावार देने वाली भारत की सर्वाधिक लोकप्रिय गेहूं किस्म।",
+      "en": "Highly adaptable wheat variety HD 2967 widely cultivated across Northern India."
+    },
+    "details": {
+      "hi": "एचडी 2967 (HD 2967) गेहूं की बुवाई के लिए किसानों का पहला और सबसे पुराना भरोसा है। इसकी सिंचाई आवश्यकता मध्यम है और बालियां लंबी होती हैं।",
+      "en": "HD 2967 is legendary for its wide adaptability and resistance. Performs consistently well across various soil conditions."
+    },
+    "usage": {
+      "hi": "40 किलोग्राम प्रति एकड़ (15 नवंबर तक बुवाई)।",
+      "en": "40 Kg seeds per acre for timely sowing window."
+    },
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQk7TtaQvirlHOL8DZzUg9sqKfxQ5niDGtoaw&s",
+    "price": "उचित दरों पर उपलब्ध / Contact for Price",
+    "packing": "40 Kg Bag",
+    "brand": "Certified Seeds",
+    "inStock": true,
+    "featured": false,
+    "tags": [
+      "Wheat",
+      "2967",
+      "Adaptable",
+      "HD 2967"
+    ],
+    "functioning": {
+      "hi": "विभिन्न प्रकार की मिट्टी और कम सिंचाई में भी स्थिर उपज देने वाली भारत की सर्वाधिक लोकप्रिय गेहूं किस्म। यह हर क्षेत्र में अनुकूल हो जाती है।",
+      "en": "Highly adaptable wheat variety with massive countrywide popularity. Delivers stable yields across different soil types and varying water availability."
+    }
+  },
+  {
+    "id": "prod-39",
+    "name": {
+      "hi": "महालक्ष्मी पूसा गोल्ड गेहूं (Mahaluxmi Pusa Gold)",
+      "en": "Mahaluxmi Pusa Gold Wheat"
+    },
+    "category": "seeds",
+    "subCategory": "wheat",
+    "categoryName": {
+      "hi": "गेहूं के बीज (Wheat Seeds)",
+      "en": "Wheat Seeds"
+    },
+    "description": {
+      "hi": "सुनहरे चमकदार, भारी दानों और खाने में सबसे मीठे गेहूं की प्रीमियम किस्म।",
+      "en": "Premium wheat seed variety producing heavy, lustrous golden grains of sweet baking quality."
+    },
+    "details": {
+      "hi": "पूसा गोल्ड (Pusa Gold) गेहूं अपने प्रीमियम सुनहरे दानों के लिए प्रसिद्ध है। इसका आटा बहुत पौष्टिक और रोटी बनाने में अत्यंत स्वादिष्ट होता है। पैदावार भी बहुत बढ़िया होती है।",
+      "en": "Pusa Gold is known for premium grain luster and grain weight. Produces sweet tasting chapattis. Highly sought after in markets."
+    },
+    "usage": {
+      "hi": "बुवाई हेतु 40 किलोग्राम प्रति एकड़ बीज प्रयोग करें।",
+      "en": "40 Kg seeds per acre sown in winter."
+    },
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2jiuLpN1e49FBSGNyf6cSjFxPOMx8wctxPw&s",
+    "price": "उचित दरों पर उपलब्ध / Contact for Price",
+    "packing": "40 Kg Bag",
+    "brand": "Mahaluxmi Seeds",
+    "inStock": true,
+    "featured": true,
+    "tags": [
+      "Pusa Gold",
+      "Wheat",
+      "Rabi",
+      "Golden Grain",
+      "Premium"
+    ],
+    "functioning": {
+      "hi": "सुनहरे चमकदार, भारी दानों और खाने में सबसे मीठे गेहूं की प्रीमियम किस्म। इसका आटा पौष्टिक और मुलायम रोटी बनाने के लिए सर्वोत्तम है।",
+      "en": "Premium wheat producing heavy golden grains with high gluten and protein quality. Preferred for making soft, tasty, and long-lasting chapattis."
+    }
+  },
+  {
+    "id": "prod-40",
+    "name": {
+      "hi": "एसएसजी हरा चारा बीज (Fodder Sorghum SSG)",
+      "en": "Fodder Sorghum SSG Seeds"
+    },
+    "category": "seeds",
+    "subCategory": "fodder",
+    "categoryName": {
+      "hi": "चारे के बीज (Fodder Seeds)",
+      "en": "Fodder Seeds"
+    },
+    "description": {
+      "hi": "पशुओं के लिए रसीला और पौष्टिक हरा चारा देने वाली मल्टी-कट ज्वार किस्म।",
+      "en": "SSG Multi-cut Sorghum Sudan Grass seeds for juicy and nutritious animal fodder."
+    },
+    "details": {
+      "hi": "ज्वार का यह बीज 3-4 कटाई देने में सक्षम है। यह पशुओं के दूध उत्पादन को बढ़ाने और उनके बेहतर स्वास्थ्य के लिए रसीला हरा चारा प्रदान करता है।",
+      "en": "Highly popular multi-cut green fodder seed. Delivers high tonnage of sweet, soft forage crops across 3-4 cuttings."
+    },
+    "usage": {
+      "hi": "12-15 किलोग्राम प्रति एकड़ (गर्मी व मानसून सीजन)।",
+      "en": "12-15 Kg seed rate per acre sown in spring/summer."
+    },
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnndsxp3cpyzW3GSEKjL1c0cnfx2OfNqxxxw&s",
+    "price": "उचित दरों पर उपलब्ध / Contact for Price",
+    "packing": "5 Kg Bag",
+    "brand": "Reputed Brands",
+    "inStock": true,
+    "featured": false,
+    "tags": [
+      "Fodder",
+      "Sorghum",
+      "Multi-cut",
+      "Cattle Feed"
+    ],
+    "functioning": {
+      "hi": "तेजी से बढ़ने वाली बहु-कटाई (3-4 बार) ज्वार। यह रसीला व मीठा चारा देती है जो दुधारू पशुओं के पाचन और दूध उत्पादन को बढ़ाने में बहुत मदद करता है।",
+      "en": "Fast-growing multi-cut Sorghum Sudan Grass. Quick regeneration after cutting provides a continuous supply of juicy, highly palatable green forage."
+    }
+  },
+  {
+    "id": "prod-41",
+    "name": {
+      "hi": "बरसीम चारा बीज (Berseem Clover)",
+      "en": "Berseem Clover Fodder Seeds"
+    },
+    "category": "seeds",
+    "subCategory": "fodder",
+    "categoryName": {
+      "hi": "चारे के बीज (Fodder Seeds)",
+      "en": "Fodder Seeds"
+    },
+    "description": {
+      "hi": "ठंड के दिनों में पशुओं के लिए प्रोटीन युक्त हरा चारा देने वाला बरसीम बीज।",
+      "en": "Protein-rich winter green fodder Berseem clover seeds for dairy cattle."
+    },
+    "details": {
+      "hi": "यह सर्दियों के मौसम का मुख्य पशु चारा है जो कई कटाई (4-5 बार) देता है। यह चारे में प्रोटीन और कैल्शियम की मात्रा बढ़ाकर पशुओं की सेहत दुरुस्त रखता है।",
+      "en": "Premium winter forage crop (Egyptian Clover). High protein digestability, yields multiple cuttings from November to April."
+    },
+    "usage": {
+      "hi": "8-10 किलोग्राम प्रति एकड़ (अक्टूबर-नवंबर में बुवाई)।",
+      "en": "8-10 Kg seeds per acre mixed with moist sand before broadcasting."
+    },
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ__-7iF8Kxm-RWiPL-sHyeCDaJeElHk0r3fg&s",
+    "price": "उचित दरों पर उपलब्ध / Contact for Price",
+    "packing": "1 Kg / 2 Kg Pack",
+    "brand": "Reputed Brands",
+    "inStock": true,
+    "featured": false,
+    "tags": [
+      "Fodder",
+      "Berseem",
+      "Winter",
+      "Clover"
+    ],
+    "functioning": {
+      "hi": "सर्दियों के चारे का राजा। यह प्रोटीन और कैल्शियम से भरपूर रसीली बरसीम है जो दुधारू पशुओं के स्वास्थ्य और दूध की फैट मात्रा को बढ़ाती है।",
+      "en": "Winter forage legume clover rich in protein and calcium. Nitrogen-fixing properties enrich the soil, while the sweet forage boosts milk yields."
+    }
+  },
+  {
+    "id": "prod-42",
+    "name": {
+      "hi": "हाइब्रिड सरसों बीज (Hybrid Mustard Seeds)",
+      "en": "Hybrid Mustard Seeds"
+    },
+    "category": "seeds",
+    "subCategory": "others",
+    "categoryName": {
+      "hi": "अन्य बीज (Other Seeds)",
+      "en": "Other Seeds"
+    },
+    "description": {
+      "hi": "अधिक शाखाओं, भरपूर फली और तेल की उच्च मात्रा (42%+) वाली हाइब्रिड पीली/काली सरसों।",
+      "en": "High branching hybrid mustard seed with high oil content (42%+)."
+    },
+    "details": {
+      "hi": "सरसों की यह हाइब्रिड किस्म झुलसा रोग के प्रति प्रतिरोधी है। इसके पौधे नीचे से शाखाएं निकालना शुरू करते हैं जिससे फलियों की संख्या अधिक होती है और दाने मोटे व काले चमकीले होते हैं।",
+      "en": "Features outstanding branching from bottom. High pod density per plant. High oil recovery rate, rust resistant."
+    },
+    "usage": {
+      "hi": "1.5 किलोग्राम प्रति एकड़ (अक्टूबर बुवाई)।",
+      "en": "1.5 Kg seeds per acre for timely winter sowing."
+    },
+    "image": "https://tse1.mm.bing.net/th/id/OIP.L4QPC26IFXX4QirOHR8vSgHaHa?pid=Api&P=0&h=180",
+    "price": "उचित दरों पर उपलब्ध / Contact for Price",
+    "packing": "1 Kg Pack",
+    "brand": "Pioneer / Reputed Brands",
+    "inStock": true,
+    "featured": false,
+    "tags": [
+      "Mustard",
+      "Sarso",
+      "Rabi",
+      "Oil Content"
+    ],
+    "functioning": {
+      "hi": "काली/पीली हाइब्रिड सरसों जो नीचे से अधिक शाखाएं निकालती है जिससे फलियों की संख्या बढ़ती है। दानों में तेल का प्रतिशत 42%+ से अधिक रहता है।",
+      "en": "High-branching mustard hybrid ensuring high pod density and uniform ripening. Seeds possess premium oil content exceeding 42%."
+    }
+  },
+  {
+    "id": "prod-43",
+    "name": {
+      "hi": "उन्नत हाइब्रिड सब्जी बीज (Hybrid Vegetable Seeds)",
+      "en": "Hybrid Vegetable Seeds"
+    },
+    "category": "seeds",
+    "subCategory": "others",
+    "categoryName": {
+      "hi": "अन्य बीज (Other Seeds)",
+      "en": "Other Seeds"
+    },
+    "description": {
+      "hi": "मिर्च, टमाटर, कद्दू वर्गीय फसलों और हरी सब्जियों के सिंजेंटा व अन्य कंपनियों के प्रमाणित बीज।",
+      "en": "Certified vegetable hybrid seeds of Tomato, Chilli, Gourds, and Green Vegetables from Syngenta."
+    },
+    "details": {
+      "hi": "सब्जी उत्पादक किसानों के लिए विशेष रूप से सिंजेंटा, बायर व अन्य प्रतिष्ठित कंपनियों के हाइब्रिड पैकेट उपलब्ध हैं जो उत्तम अंकुरण क्षमता और अधिक फलन देते हैं।",
+      "en": "High germination vegetable seeds packets for kitchen gardening and commercial vegetable farming. Disease resilient."
+    },
+    "usage": {
+      "hi": "सब्जी किस्म और क्यारी तैयारी नियमावली के अनुसार बुवाई करें।",
+      "en": "Sow in lines or prepare nursery beds based on vegetable type."
+    },
+    "image": "https://www.beejkart.com/cdn/shop/files/Tomato-Namdhari-NS-592-scaled.jpg?v=1716173972",
+    "price": "उचित दरों पर उपलब्ध / Contact for Price",
+    "packing": "10g / 50g Pouches",
+    "brand": "Syngenta / Reputed Brands",
+    "inStock": true,
+    "featured": false,
+    "tags": [
+      "Vegetables",
+      "Tomato",
+      "Chilli",
+      "Syngenta",
+      "Seeds"
+    ],
+    "functioning": {
+      "hi": "टमाटर, मिर्च, लौकी व हरी सब्जियों के 100% प्रमाणित हाइब्रिड बीज। यह रोग मुक्त पौधे और अधिक अवधि तक फल देने की उच्च अंकुरण क्षमता रखते हैं।",
+      "en": "Certified high-germination hybrid vegetable seeds from Syngenta/Bayer. Bred for disease resistance and prolific fruiting in home or farm gardens."
+    }
+  }
+]

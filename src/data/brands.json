@@ -1,0 +1,47 @@
+[
+  {
+    "id": "b-01",
+    "name": "Uttam Fertilizers",
+    "logo": "uttam_logo.png",
+    "desc": {
+      "hi": "गुणवत्तापूर्ण रासायनिक खादों (DAP और सुपरफॉस्फेट) के उत्पादन में देश का एक अग्रणी और विश्वसनीय ब्रांड।",
+      "en": "Leading national brand producing high-grade chemical fertilizers including DAP and Superphosphates."
+    }
+  },
+  {
+    "id": "b-02",
+    "name": "RCF (Rashtriya Chemicals & Fertilizers)",
+    "logo": "rcf_logo.png",
+    "desc": {
+      "hi": "भारत सरकार का उपक्रम जो किसानों को सर्वोत्तम नीम कोटेड यूरिया और सुफला (NPK) खाद प्रदान करता है।",
+      "en": "A Government of India undertaking delivering high-quality Neem Coated Urea and Suphala (NPK) fertilizers."
+    }
+  },
+  {
+    "id": "b-03",
+    "name": "Bayer CropScience",
+    "logo": "bayer_logo.png",
+    "desc": {
+      "hi": "फसल सुरक्षा और कीट नियंत्रण के क्षेत्र में विश्व प्रसिद्ध जर्मन तकनीक के असली कीटनाशक और बीज।",
+      "en": "World-renowned German crop protection products, insecticides, and premium hybrid seeds."
+    }
+  },
+  {
+    "id": "b-04",
+    "name": "Syngenta",
+    "logo": "syngenta_logo.png",
+    "desc": {
+      "hi": "उन्नत फफूंदनाशक, कीटनाशक और सब्जियों के उच्च गुणवत्ता वाले हाइब्रिड बीजों की अग्रणी निर्माता।",
+      "en": "Leading manufacturer of advanced fungicides, insecticides, and top-tier vegetable seeds."
+    }
+  },
+  {
+    "id": "b-05",
+    "name": "Shriram Seeds",
+    "logo": "shriram_logo.png",
+    "desc": {
+      "hi": "गेहूं के 'सुपर 303' और धान की उन्नत किस्मों के लिए उत्तर भारत के किसानों का सबसे पसंदीदा ब्रांड।",
+      "en": "North India's favorite brand for Shriram 'Super 303' wheat and other elite crop seeds."
+    }
+  }
+]

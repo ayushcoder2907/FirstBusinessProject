@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ann-1",
+    "text": {
+      "hi": "📢 खरीफ सीजन के लिए पायनियर 27P31 और श्रीराम सुपर धान के नए प्रमाणित बीज दुकान पर उपलब्ध हैं!",
+      "en": "📢 New certified seeds of Pioneer 27P31 and Shriram Super Paddy for Kharif season are now in stock!"
+    },
+    "active": true
+  },
+  {
+    "id": "ann-2",
+    "text": {
+      "hi": "🌾 आरसीएफ यूरिया और उत्तम डीएपी (DAP) का नया असली स्टॉक उपलब्ध है।",
+      "en": "🌾 Fresh stock of RCF Urea and Uttam DAP is now available."
+    },
+    "active": true
+  },
+  {
+    "id": "ann-3",
+    "text": {
+      "hi": "🛡️ फसल सुरक्षा के लिए बायर (Bayer) और सिंजेंटा (Syngenta) के कीटनाशकों पर 10% तक की विशेष छूट!",
+      "en": "🛡️ Special discount of up to 10% on crop protection chemicals from Bayer and Syngenta!"
+    },
+    "active": true
+  }
+]

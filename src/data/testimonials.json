@@ -1,0 +1,70 @@
+[
+  {
+    "id": "t-01",
+    "name": {
+      "hi": "रामपाल सिंह",
+      "en": "Rampal Singh"
+    },
+    "crop": {
+      "hi": "धान और गेहूं",
+      "en": "Paddy & Wheat"
+    },
+    "rating": 5,
+    "text": {
+      "hi": "मैं पिछले 3 सालों से मधु खाद भंडार से खाद और बीज खरीद रहा हूँ। यहाँ कभी भी नकली या मिलावटी सामान नहीं मिला। इनके द्वारा सुझाए गए बीजों से मेरी धान की पैदावार पिछले साल 20% तक बढ़ी।",
+      "en": "I have been buying fertilizer and seed from Madhu Khad Bhandar for the last 3 years. Never did I get duplicate or adulterated goods. The seeds recommended by them increased my paddy yield by 20% last year."
+    },
+    "date": "2026-05-15"
+  },
+  {
+    "id": "t-02",
+    "name": {
+      "hi": "सतीश कुमार",
+      "en": "Satish Kumar"
+    },
+    "crop": {
+      "hi": "आलू और सब्जियां",
+      "en": "Potato & Vegetables"
+    },
+    "rating": 5,
+    "text": {
+      "hi": "यहाँ की सबसे अच्छी बात यह है कि पीयूष (गोलू) भैया केवल सामान बेचते नहीं हैं, बल्कि फसल में बीमारी लगने पर सही दवा भी बताते हैं। बायर का कॉन्फिडोर दवा छिड़कने से मेरी मिर्च की फसल चूसक कीटों से बच गई।",
+      "en": "The best thing here is that Piyush Golu Bhaiya doesn't just sell products; he recommends the right medicine when crops get diseased. Spraying Bayer's Confidor saved my chili crop from sucking pests."
+    },
+    "date": "2026-05-28"
+  },
+  {
+    "id": "t-03",
+    "name": {
+      "hi": "हरविंदर सिंह",
+      "en": "Harvinder Singh"
+    },
+    "crop": {
+      "hi": "गन्ना और सरसों",
+      "en": "Sugarcane & Mustard"
+    },
+    "rating": 5,
+    "text": {
+      "hi": "थोक खरीद के लिए उत्तम दुकान। असली ब्रांडेड यूरिया और पोटाश हमेशा सही व नियंत्रित दामों पर मिलते हैं। अन्य दुकानों की तरह कालाबाजारी नहीं होती। इनका स्वभाव बहुत ही दोस्ताना और सहायक है।",
+      "en": "Excellent shop for bulk buying. Genuine Urea and Potash are always available at controlled rates. No black-marketing like other shops. Their nature is very friendly and supportive."
+    },
+    "date": "2026-06-02"
+  },
+  {
+    "id": "t-04",
+    "name": {
+      "hi": "राजेश नागर",
+      "en": "Rajesh Nagar"
+    },
+    "crop": {
+      "hi": "बागवानी (आम और अमरुद)",
+      "en": "Horticulture (Mango & Guava)"
+    },
+    "rating": 5,
+    "text": {
+      "hi": "मैंने अपने बगीचे के लिए यहाँ से केंचुआ खाद और ट्राइकोडर्मा खरीदा था। मिट्टी इतनी भुरभुरी और उपजाऊ हो गई है कि पेड़ों का विकास बहुत तेजी से हो रहा है। जैविक खेती करने वालों के लिए बेस्ट जगह।",
+      "en": "I bought vermicompost and Trichoderma from here for my orchard. The soil became so loose and fertile that tree growth has accelerated. Best place for organic farming."
+    },
+    "date": "2026-06-08"
+  }
+]

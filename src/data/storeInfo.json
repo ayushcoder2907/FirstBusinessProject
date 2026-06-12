@@ -1,0 +1,76 @@
+{
+  "shopName": {
+    "hi": "मधु खाद भंडार",
+    "en": "Madhu Khad Bhandar"
+  },
+  "tagline": {
+    "hi": "बेहतर खेती के लिए आपका भरोसेमंद साथी",
+    "en": "Your Trusted Partner for Better Farming"
+  },
+  "ownerName": {
+    "hi": "श्री पीयूष यादव (गोलू)",
+    "en": "Mr. Piyush Yadav (Golu)"
+  },
+  "ownerMessage": {
+    "hi": "नमस्ते किसान भाइयों! मधु खाद भंडार में हमारा उद्देश्य हमेशा से हर किसान को उत्तम श्रेणी के बीज, खाद और कीटनाशक उपलब्ध कराना रहा है। हम फसल की सही उपज और मिट्टी की उर्वरता बढ़ाने के लिए हर समय किसानों का सहयोग करने के लिए प्रतिबद्ध हैं। आपका भरोसा ही हमारी असली कमाई है।",
+    "en": "Namaste Farmer Brothers! Our goal at Madhu Khad Bhandar has always been to provide high-quality seeds, fertilizers, and crop protection products to every farmer. We are committed to supporting farmers in maximizing their yield and maintaining soil health. Your trust is our greatest asset."
+  },
+  "contact": {
+    "phone": "+91 70074 24970",
+    "phoneDial": "+917007424970",
+    "whatsapp": "+91 70074 24970",
+    "whatsappLink": "https://wa.me/917007424970",
+    "email": "impy13ro45@gmail.com",
+    "address": {
+      "hi": "बहावलपुर, तालग्राम रोड, छिबरामऊ, कन्नौज, उत्तर प्रदेश - 209721",
+      "en": "Bahawalpur, Talgram Road, Chhibramau, Kannauj, Uttar Pradesh - 209721"
+    },
+    "mapEmbed": "https://maps.google.com/maps?q=27.135470,79.513368&z=16&output=embed",
+    "mapLink": "https://maps.app.goo.gl/soaPhbGnPeHGsSLB9"
+  },
+  "timings": {
+    "weekdays": {
+      "hi": "सोमवार से शनिवार: सुबह 9:00 बजे से शाम 7:00 बजे तक",
+      "en": "Monday to Saturday: 9:00 AM to 7:00 PM"
+    },
+    "sunday": {
+      "hi": "रविवार: सुबह 9:00 बजे से शाम 7:00 बजे तक",
+      "en": "Sunday: 9:00 AM to 7:00 PM"
+    }
+  },
+  "stats": [
+    {
+      "value": "3+",
+      "label": {
+        "hi": "वर्षों का भरोसा",
+        "en": "Years of Trust"
+      }
+    },
+    {
+      "value": "2,000+",
+      "label": {
+        "hi": "संतुष्ट किसान",
+        "en": "Happy Farmers Served"
+      }
+    },
+    {
+      "value": "8+",
+      "label": {
+        "hi": "उत्पाद श्रेणियाँ",
+        "en": "Product Categories"
+      }
+    },
+    {
+      "value": "15+",
+      "label": {
+        "hi": "विश्वसनीय ब्रांड्स",
+        "en": "Trusted Brands"
+      }
+    }
+  ],
+  "socials": {
+    "facebook": "https://facebook.com/madhukhadbhandar",
+    "youtube": "https://youtube.com/c/madhukhadbhandar",
+    "whatsapp": "https://wa.me/917007424970"
+  }
+}

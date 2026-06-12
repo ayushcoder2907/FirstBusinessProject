@@ -1,0 +1,24 @@
+{
+  "short_name": "मधु खाद",
+  "name": "मधु खाद भंडार (Madhu Khad Bhandar)",
+  "description": "बेहतर खेती के लिए आपका भरोसेमंद साथी - खाद, उन्नत हाइब्रिड बीज और फसल सुरक्षा रसायन।",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#1b5e20",
+  "background_color": "#f7faf6",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3014/3014388.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3014/3014388.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ]
+}
